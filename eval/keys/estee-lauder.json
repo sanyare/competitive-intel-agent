@@ -1,0 +1,147 @@
+[
+  {
+    "id": "estee-lauder-01",
+    "fact": "Quarterly net sales were $3,715m, up 7%",
+    "must_match": [
+      [
+        "3,715",
+        "3.7"
+      ],
+      "7%"
+    ],
+    "source": {
+      "document": "Form 10-Q, quarter to 30 September 2026",
+      "page": 39
+    }
+  },
+  {
+    "id": "estee-lauder-02",
+    "fact": "Operating margin rose to 11.0% from 4.9%",
+    "must_match": [
+      [
+        "11.0%",
+        "11%"
+      ],
+      "4.9%"
+    ],
+    "source": {
+      "document": "Form 10-Q, quarter to 30 September 2026",
+      "page": 44
+    }
+  },
+  {
+    "id": "estee-lauder-03",
+    "fact": "Gross margin rose to 75.7%",
+    "must_match": [
+      "75.7%"
+    ],
+    "source": {
+      "document": "Form 10-Q, quarter to 30 September 2026",
+      "page": 42
+    }
+  },
+  {
+    "id": "estee-lauder-04",
+    "fact": "Fragrance sales rose 19%",
+    "must_match": [
+      "Fragrance",
+      [
+        "19%",
+        "20%"
+      ]
+    ],
+    "source": {
+      "document": "Form 10-Q, quarter to 30 September 2026",
+      "page": 39
+    }
+  },
+  {
+    "id": "estee-lauder-05",
+    "fact": "Skin care sales rose 5%",
+    "must_match": [
+      [
+        "Skin care",
+        "Skincare"
+      ],
+      [
+        "5%",
+        "4%"
+      ]
+    ],
+    "source": {
+      "document": "Form 10-Q, quarter to 30 September 2026",
+      "page": 39
+    }
+  },
+  {
+    "id": "estee-lauder-06",
+    "fact": "Makeup sales rose 2%",
+    "must_match": [
+      "Makeup",
+      [
+        "2%",
+        "1%"
+      ]
+    ],
+    "source": {
+      "document": "Form 10-Q, quarter to 30 September 2026",
+      "page": 39
+    }
+  },
+  {
+    "id": "estee-lauder-07",
+    "fact": "Mainland China sales were $614m against $532m",
+    "must_match": [
+      "China",
+      [
+        "614",
+        "15%"
+      ]
+    ],
+    "source": {
+      "document": "Form 10-Q, quarter to 30 September 2026",
+      "page": 36
+    }
+  },
+  {
+    "id": "estee-lauder-08",
+    "fact": "Net earnings were $233m against $47m",
+    "must_match": [
+      "233"
+    ],
+    "source": {
+      "document": "Form 10-Q, quarter to 30 September 2026",
+      "page": 35
+    }
+  },
+  {
+    "id": "estee-lauder-09",
+    "fact": "Restructuring and other charges fell to $40m from $89m",
+    "must_match": [
+      "restructuring",
+      [
+        "40",
+        "41"
+      ]
+    ],
+    "source": {
+      "document": "Form 10-Q, quarter to 30 September 2026",
+      "page": 35
+    }
+  },
+  {
+    "id": "estee-lauder-10",
+    "fact": "La Mer and The Ordinary together added about $97m",
+    "must_match": [
+      [
+        "La Mer",
+        "The Ordinary"
+      ],
+      "97"
+    ],
+    "source": {
+      "document": "Form 10-Q, quarter to 30 September 2026",
+      "page": 39
+    }
+  }
+]

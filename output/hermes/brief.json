@@ -1,0 +1,593 @@
+{
+  "slug": "hermes",
+  "name": "Hermès",
+  "group": "Hermès International",
+  "generated_at": "2026-12-17T07:09:58+00:00",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.205428,
+  "seconds": 49.4,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 6315,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 9890
+  },
+  "budget": 60000,
+  "documents": [
+    {
+      "id": "d1",
+      "title": "Q3 2026 revenue report",
+      "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-10/1792602512/hermes_20261022_revenue_q3_en.pdf",
+      "date": "2026-10-22",
+      "scope": "group",
+      "sha256": "5937e0b2a7590df028e249771b1c3a929a1587f664d4aa8e63367e585aa3c1d6",
+      "note": null,
+      "page_count": 6,
+      "read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "skipped": [],
+      "empty": []
+    }
+  ],
+  "news": [
+    {
+      "id": "n4",
+      "title": "Hermès Gets Rare Sell Call as Barclays Sees More Pain for Luxury",
+      "outlet": "Bloomberg",
+      "date": "2026-12-14",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekNHZk1ZbHB0bWRzYVFjRGFLVTcxV0xSTUJ2SWEwc1ZMNXVpajVUXzd3XzFIMU9vc1VyZ09hYWkyNVJlV0NFbDRVVXdZTlk2bkNBeExackFFdzFVZ0xCMTdQNTVWeTd6YUhhbWJGeWhmeW5PdHhXcGJKQm9ONzhVQUUtdjdLb2dmd3RHUmNWX2R1MjlaVTE2Wl9SRE41ZURLbWc2QmhkUHZ3RVJ4QWVpSjg4SW1Sdw?oc=5"
+    },
+    {
+      "id": "n13",
+      "title": "Goyard Led Handbag Brands for Average Value Retention, Followed by Hermès",
+      "outlet": "WWD",
+      "date": "2026-12-09",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNjJLRkZSaTdXalhQRmtMSnluZ3JRVE8yY0gwSFRlUDBJS0wtdjRyV0RVTFFvTWNxaENPR0JzQ0pCLXRGZlRKN3FxM21fbDVCSlpwcVphd0VkRmhkc0cyUV9tRjBVOHhyUEZjd0tEOFA2LWhBWVRLRlJZbTRSaHJua2xaXzRsc25lOTNYZ01VVnZ6SFc1cm1pLWVmS2o2ZTFaS1B0c0dTNGZpUHJ1NC1CUg?oc=5"
+    },
+    {
+      "id": "n21",
+      "title": "Amazon Drops Surprise Birkin Black Friday Sale, With Hermès Bags for Up to 25% Off",
+      "outlet": "WWD",
+      "date": "2026-11-28",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1NLckotV2lTbXYwLWk2azgyTm1NN1RxZWo0dXNVSHlrUEo5bjhhUEk5Vm9ZVkE0NFlfTGpMbDROYmxxbzhtd1lQS2lxaUxzMmY4VEcxdHR4eUNpQUZuaDg2SUpIbFlURy04UjNpOXFYMTdFWUNxTWxqSDdkeXRleGFPUkI0OE5naTltYWVPbXphRmM3TDQ0SmVoT2VxZ0FpUWNGeUhn?oc=5"
+    },
+    {
+      "id": "n22",
+      "title": "In Focus Quota quandaries Piles of Birkins and sales staff woes reveal hidden side of Hermès",
+      "outlet": "Glitz",
+      "date": "2026-11-26",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY3RZelFuOThCM2JqSy1IMEVBRzF6WHpNT281SkJqenE0czBZVlkwRWl3X1RidmR2NERpTzV0aDkzODUtbHhGSXZlSkt6ZWFBZXJ0WVZrZHo0am14dDBxZFpaTnF4dTl4cjM0cXZaYzFsV042SHRDNXNTNDBHNnQtS1dFNF9xYjhBQjdlcW9ZTm8tLTN4a2czbUFlTDEtYlE2MlNpVEprZG8tWWhyMnp1eTBFU0ktcktnek5rYi1uWmNsSkU?oc=5"
+    },
+    {
+      "id": "n24",
+      "title": "Online luxury: HSBC index favors Chanel and Vuitton, snubbing Hermès",
+      "outlet": "La conceria.it",
+      "date": "2026-11-26",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUDdtUTZSTUs0WHBpdk5NVGI4TjJ3RWhkNTg2TXVPQXVVUElnY2RsVUM1a1BPUUk1M1o4cm54akhYUW9YTVJTdEJUX08wY0RnNXh3dFk1ZkVSRUNEQ2UxSzE4UkRiR1dwZmtKVXZZalp3SVg1Rm9pVVhQYU5vc3FqOHhrQUJNSmU3RkQwSXpBV1BpVHJTcm1hcjNYTk5Kd3lFYTNVNGFn?oc=5"
+    }
+  ],
+  "news_read": 25,
+  "news_error": null,
+  "facts": [
+    {
+      "id": "f1",
+      "source": "d1",
+      "page": 4,
+      "claim": "The group's revenue was 12,260 million euros, up from 11,916 million euros, a rise of 2.9% as published and 5.5% at constant exchange rates.",
+      "quote": "TOTAL  12,260 11,916 2.9% 5.5%",
+      "period": "end of September 2026",
+      "topic": "revenue",
+      "kind": "document"
+    },
+    {
+      "id": "f2",
+      "source": "d1",
+      "page": 4,
+      "claim": "The group's quarterly revenue was 4,096 million euros, up from 3,881 million euros, a rise of 5.5% as published and 4.3% at constant exchange rates.",
+      "quote": "TOTAL  4,096 3,881 5.5% 4.3%",
+      "period": "3rd quarter 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f4",
+      "source": "d1",
+      "page": 6,
+      "claim": "The group's recurring operating income was 3,351 million euros, up from 3,327 million euros in the same half a year earlier.",
+      "quote": "Recurring operating income (2) 3,351 6,569 3,327",
+      "period": "H1 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f6",
+      "source": "d1",
+      "page": 6,
+      "claim": "The group's net profit was 2,238 million euros, slightly down from 2,246 million euros in the same half a year earlier.",
+      "quote": "Net profit – Group share 2,238 4,524 2,246",
+      "period": "H1 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f7",
+      "source": "d1",
+      "page": 6,
+      "claim": "The group's net cash position was 12,310 million euros, up from 10,319 million euros a year earlier.",
+      "quote": "Net cash position (4) 12,310 12,239 10,319",
+      "period": "H1 2026",
+      "topic": "investment",
+      "kind": "document"
+    },
+    {
+      "id": "f9",
+      "source": "d1",
+      "page": 6,
+      "claim": "The group's workforce was 27,107 employees, up from 25,697 a year earlier.",
+      "quote": "Workforce (number of employees) (6) 27,107 26,494 25,697",
+      "period": "H1 2026",
+      "topic": "supply",
+      "kind": "document"
+    },
+    {
+      "id": "f10",
+      "source": "d1",
+      "page": 5,
+      "claim": "The group's Leather Goods and Saddlery revenue was 5,673 million euros, up from 5,278 million euros, a rise of 7.5% as published and 10.2% at constant exchange rates.",
+      "quote": "Leather Goods and Saddlery (1)  5,673 5,278 7.5% 10.2%",
+      "period": "end of September 2026",
+      "topic": "products",
+      "kind": "document"
+    },
+    {
+      "id": "f11",
+      "source": "d1",
+      "page": 5,
+      "claim": "The group's quarterly Leather Goods and Saddlery revenue was 1,912 million euros, up from 1,700 million euros, a rise of 10.8% at constant exchange rates.",
+      "quote": "Leather Goods and Saddlery (1)  1,912 1,700 12.4% 10.8%",
+      "period": "3rd quarter 2026",
+      "topic": "products",
+      "kind": "document"
+    },
+    {
+      "id": "f12",
+      "source": "d1",
+      "page": 5,
+      "claim": "The group's quarterly Ready-to-wear and Accessories revenue was 1,141 million euros, down from 1,157 million euros, a fall of 2.0% at constant exchange rates.",
+      "quote": "Ready-to-wear and Accessories (2)  1,141 1,157 (1.4%) (2.0%)",
+      "period": "3rd quarter 2026",
+      "topic": "products",
+      "kind": "document"
+    },
+    {
+      "id": "f13",
+      "source": "d1",
+      "page": 5,
+      "claim": "The group's quarterly Watches revenue was 125 million euros, down from 131 million euros, a fall of 6.0% at constant exchange rates.",
+      "quote": "Watches  125 131 (5.0%) (6.0%)",
+      "period": "3rd quarter 2026",
+      "topic": "products",
+      "kind": "document"
+    },
+    {
+      "id": "f14",
+      "source": "d1",
+      "page": 5,
+      "claim": "The group's Perfume and Beauty revenue was 361 million euros, down from 367 million euros, a fall of 0.7% at constant exchange rates.",
+      "quote": "Perfume and Beauty  361 367 (1.5%) (0.7%)",
+      "period": "end of September 2026",
+      "topic": "beauty",
+      "kind": "document"
+    },
+    {
+      "id": "f15",
+      "source": "d1",
+      "page": 5,
+      "claim": "The group's quarterly Perfume and Beauty revenue was 128 million euros, up from 118 million euros, a rise of 7.5% at constant exchange rates.",
+      "quote": "Perfume and Beauty  128 118 7.9% 7.5%",
+      "period": "3rd quarter 2026",
+      "topic": "beauty",
+      "kind": "document"
+    },
+    {
+      "id": "f16",
+      "source": "d1",
+      "page": 4,
+      "claim": "The group's revenue in Asia-Pacific excluding Japan was 5,182 million euros, up from 5,163 million euros, a rise of 1.6% at constant exchange rates.",
+      "quote": "Asia-Pacific (excl. Japan)  5,182 5,163 0.4% 1.6%",
+      "period": "end of September 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f18",
+      "source": "d1",
+      "page": 1,
+      "claim": "The group says Greater China sales were stable in a more difficult context.",
+      "quote": "Greater China was stable over the period in a more difficult context.",
+      "period": "end of September 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f19",
+      "source": "d1",
+      "page": 4,
+      "claim": "The group's revenue in the Americas was 2,376 million euros, up from 2,169 million euros, a rise of 13.1% at constant exchange rates.",
+      "quote": "Americas  2,376 2,169 9.5% 13.1%",
+      "period": "end of September 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f20",
+      "source": "d1",
+      "page": 4,
+      "claim": "The group's quarterly revenue in the Americas was 791 million euros, up from 714 million euros, a rise of 8.8% at constant exchange rates.",
+      "quote": "Americas  791 714 10.7% 8.8%",
+      "period": "3rd quarter 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f21",
+      "source": "d1",
+      "page": 4,
+      "claim": "The group's revenue in Japan was 1,200 million euros, down 0.3% as published but up 10.5% at constant exchange rates.",
+      "quote": "Japan  1,200 1,204 (0.3%) 10.5%",
+      "period": "end of September 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f22",
+      "source": "d1",
+      "page": 4,
+      "claim": "The group's revenue in Europe excluding France was 1,852 million euros, up from 1,721 million euros, a rise of 9.0% at constant exchange rates.",
+      "quote": "Europe (excl. France)  1,852 1,721 7.6% 9.0%",
+      "period": "end of September 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f23",
+      "source": "d1",
+      "page": 4,
+      "claim": "The group's revenue in the Other area (Middle East) was 479 million euros, down from 515 million euros, a fall of 4.3% at constant exchange rates.",
+      "quote": "Other (Middle East)  479 515 (7.1%) (4.3%)",
+      "period": "end of September 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f24",
+      "source": "d1",
+      "page": 2,
+      "claim": "The group says three new leather goods workshops will open in the coming years.",
+      "quote": "Three new leather goods workshops will open in the coming years:",
+      "period": "2027 to 2030",
+      "topic": "supply",
+      "kind": "document"
+    },
+    {
+      "id": "f25",
+      "source": "d1",
+      "page": 2,
+      "claim": "The group plans to expand its watchmaking site in Le Noirmont, Switzerland, by 2028.",
+      "quote": "the expansion of the watchmaking site in Le Noirmont in Switzerland by 2028.",
+      "period": "by 2028",
+      "topic": "supply",
+      "kind": "document"
+    },
+    {
+      "id": "f26",
+      "source": "d1",
+      "page": 2,
+      "claim": "The group opened a new Maison at 166 New Bond Street in London, inaugurated on June 16.",
+      "quote": "166 New Bond Street in London, successfully inaugurated on June 16.",
+      "period": "third quarter",
+      "topic": "stores",
+      "kind": "document"
+    },
+    {
+      "id": "f27",
+      "source": "d1",
+      "page": 1,
+      "claim": "The group is preparing the introduction of Couture by Nadège Vanhée next January.",
+      "quote": "introduction of Couture by Nadège Vanhée",
+      "period": "next January",
+      "topic": "products",
+      "kind": "document"
+    },
+    {
+      "id": "f28",
+      "source": "d1",
+      "page": 3,
+      "claim": "The group confirms an ambitious goal for revenue growth at constant exchange rates, without giving a figure.",
+      "quote": "group confirms an ambitious goal for revenue growth at constant exchange rates.",
+      "period": "medium-term",
+      "topic": "outlook",
+      "kind": "document"
+    },
+    {
+      "id": "f29",
+      "source": "d1",
+      "page": 3,
+      "claim": "The group credits its integrated artisanal model, balanced distribution, creativity and client loyalty for its confidence.",
+      "quote": "The group continues its development with confidence, thanks to the highly integrated artisanal model,",
+      "period": "end of September 2026",
+      "topic": "outlook",
+      "kind": "document"
+    },
+    {
+      "id": "f30",
+      "source": "n4",
+      "page": 0,
+      "claim": "Bloomberg reports that Hermès received a rare sell call as Barclays sees more pain for luxury.",
+      "quote": "Hermès Gets Rare Sell Call as Barclays Sees More Pain for Luxury",
+      "period": "",
+      "topic": "risk",
+      "kind": "headline"
+    },
+    {
+      "id": "f31",
+      "source": "n13",
+      "page": 0,
+      "claim": "WWD reports that Goyard led handbag brands for average value retention, followed by Hermès.",
+      "quote": "Goyard Led Handbag Brands for Average Value Retention, Followed by Hermès",
+      "period": "",
+      "topic": "pricing",
+      "kind": "headline"
+    },
+    {
+      "id": "f32",
+      "source": "n22",
+      "page": 0,
+      "claim": "Glitz reports on quota problems, piles of Birkins and sales staff woes at Hermès.",
+      "quote": "Quota quandaries Piles of Birkins and sales staff woes reveal hidden side of Hermès",
+      "period": "",
+      "topic": "risk",
+      "kind": "headline"
+    },
+    {
+      "id": "f33",
+      "source": "n21",
+      "page": 0,
+      "claim": "WWD reports that Amazon held a surprise Black Friday sale with Hermès bags for up to 25% off.",
+      "quote": "Amazon Drops Surprise Birkin Black Friday Sale, With Hermès Bags for Up to 25% Off",
+      "period": "",
+      "topic": "pricing",
+      "kind": "headline"
+    },
+    {
+      "id": "f34",
+      "source": "n24",
+      "page": 0,
+      "claim": "La conceria.it reports that an HSBC online luxury index favors Chanel and Vuitton over Hermès.",
+      "quote": "Online luxury: HSBC index favors Chanel and Vuitton, snubbing Hermès",
+      "period": "",
+      "topic": "other",
+      "kind": "headline"
+    }
+  ],
+  "removed": [
+    {
+      "id": "f3",
+      "source": "d1",
+      "page": 6,
+      "claim": "The group's growth at constant exchange rates was 6.1% in the half, down from 8.1% in the same half a year earlier and below 8.9% for the prior full year.",
+      "quote": "Growth at constant exchange rates vs. n-1 (1) 6.1% 8.9% 8.1%",
+      "period": "H1 2026",
+      "topic": "growth",
+      "reason": "the direction (up or down) of 8.1% differs from the quote"
+    },
+    {
+      "id": "f5",
+      "source": "d1",
+      "page": 6,
+      "claim": "The group's operating income was 41.0% of revenue, down from 41.4% in the same half a year earlier.",
+      "quote": "As a % of revenue 41.0% 41.0% 41.4%",
+      "period": "H1 2026",
+      "topic": "profitability",
+      "reason": "the direction (up or down) of 41.4% differs from the quote"
+    },
+    {
+      "id": "f8",
+      "source": "d1",
+      "page": 6,
+      "claim": "The group's operating investments were 344 million euros, up from 316 million euros in the same half a year earlier.",
+      "quote": "Operating investments 344 1,161 316",
+      "period": "H1 2026",
+      "topic": "investment",
+      "reason": "number 316 million is not in the quote"
+    },
+    {
+      "id": "f17",
+      "source": "d1",
+      "page": 4,
+      "claim": "The group's quarterly revenue in Asia-Pacific excluding Japan was 1,650 million euros, flat (0.0%) at constant exchange rates although up 3.8% as published.",
+      "quote": "Asia-Pacific (excl. Japan)  1,650 1,589 3.8% 0.0%",
+      "period": "3rd quarter 2026",
+      "topic": "regions",
+      "reason": "the direction (up or down) of 0.0% differs from the quote"
+    }
+  ],
+  "judgments": [
+    {
+      "section": "goals",
+      "text": "Hermès appears to want steady long-term growth without giving up its very high margin. It repeats an ambitious growth goal but attaches no figure, which leaves it room to slow down without missing a public target.",
+      "fact_ids": [
+        "f28"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "goals",
+      "text": "It seems willing to let profit growth lag while it builds for the future: investment and headcount rose even as operating margin slipped and net profit edged down.",
+      "fact_ids": [
+        "f6",
+        "f9"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "assumptions",
+      "text": "Management seems to believe its craft model and loyal clients will carry it through a weak market. Leather supports that view, but falling sales in ready-to-wear and watches suggest the loyalty does not stretch equally to every category.",
+      "fact_ids": [
+        "f29",
+        "f11",
+        "f12",
+        "f13"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "assumptions",
+      "text": "Adding workshops assumes demand for its bags will stay ahead of supply for years. If press reports of unsold stock and discounted resale point to a real trend, that could be a blind spot, though headlines alone do not prove it.",
+      "fact_ids": [
+        "f24",
+        "f32",
+        "f33"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "strategy",
+      "text": "Hermès competes mainly through leather goods, expanding its own production gradually instead of chasing volume quickly. Leather is its largest sector and is growing much faster than the group as a whole.",
+      "fact_ids": [
+        "f1",
+        "f10",
+        "f24"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "strategy",
+      "text": "It is using flagship stores and the coming couture launch to raise the brand's standing beyond bags. Couture looks more like an image investment than an early source of sales.",
+      "fact_ids": [
+        "f26",
+        "f27"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "Its greatest strengths are leather demand, exceptional profitability and a large cash pile. It could sustain a long fight over stores, talent or craft capacity without needing outside funding.",
+      "fact_ids": [
+        "f7",
+        "f11"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "It is weaker outside its core: watches and ready-to-wear shrank in the latest quarter. Beauty is small but recovered in that quarter, so it should not be written off.",
+      "fact_ids": [
+        "f12",
+        "f13",
+        "f15"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "Hermès will probably keep adding leather capacity and upgrading stores despite the slowdown, because the plans are already announced and it has the cash to fund them.",
+      "fact_ids": [
+        "f7",
+        "f24",
+        "f26"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "It will likely use the couture launch to bring fresh attention to its fashion offer, where recent sales have been soft. Whether that lifts ready-to-wear sales is uncertain.",
+      "fact_ids": [
+        "f12",
+        "f27"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "Asia excluding Japan is its largest region, yet sales there were flat at constant exchange rates in the latest quarter and Greater China was only stable. A rival with real momentum among Chinese clients could gain ground.",
+      "fact_ids": [
+        "f16",
+        "f18"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "Growth leans heavily on leather, so any loss of scarcity would hurt more than weakness elsewhere. Reports that Goyard leads on value retention suggest its resale advantage is being contested, although Hermès still ranks close behind.",
+      "fact_ids": [
+        "f10",
+        "f31",
+        "f33"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "The Americas remain a strong market, but growth in the latest quarter was below the year-to-date rate. With Asia flat, a further slowdown there would leave fewer regions to carry the group.",
+      "fact_ids": [
+        "f19",
+        "f20"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "Do not attack Hermès head-on in top-end leather, where demand and funding are strongest. Put effort first into watches and ready-to-wear, where its sales are falling, and move before couture refreshes its fashion image.",
+      "fact_ids": [
+        "f7",
+        "f11",
+        "f12",
+        "f13",
+        "f27"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "Win over clients frustrated by how Hermès bags are sold: offer clear waiting times, open access and no pressure to buy other items. First test through client interviews whether the reported quota problems are widespread.",
+      "fact_ids": [
+        "f32"
+      ],
+      "headline_only": true
+    },
+    {
+      "section": "so_what",
+      "text": "Focus client events and top sales staff on Greater China while Hermès is only holding steady there, and build a stronger online service, where an outside index reportedly favors its rivals.",
+      "fact_ids": [
+        "f18",
+        "f34"
+      ],
+      "headline_only": false
+    }
+  ],
+  "removed_judgments": [],
+  "gaps": [
+    "How much of the growth came from price increases and how much from volume or product mix.",
+    "Profit by product sector and by region, which would show how far leather funds the weaker categories.",
+    "Client data: how many are new, how many return, and how much sales depend on the top spenders.",
+    "Waiting lists, stock levels and the rules staff follow when offering the most sought-after bags.",
+    "Sales in mainland China separately from the rest of Asia, and spending by Chinese clients abroad.",
+    "Online sales and the reasoning behind the analyst downgrades, since only headlines are available."
+  ],
+  "changes": {
+    "since": null,
+    "new_documents": [],
+    "changed_documents": [],
+    "removed_documents": [],
+    "new_headlines": [],
+    "new_headline_count": 0,
+    "news_compared": false
+  }
+}

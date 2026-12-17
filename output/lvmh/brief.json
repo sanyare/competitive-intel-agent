@@ -1,0 +1,614 @@
+{
+  "slug": "lvmh",
+  "name": "LVMH",
+  "group": "LVMH",
+  "generated_at": "2026-12-17T07:11:03+00:00",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.23772439999999997,
+  "seconds": 63.7,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 7935,
+    "cache_read_input_tokens": 1682,
+    "cache_creation_input_tokens": 9835
+  },
+  "budget": 60000,
+  "documents": [
+    {
+      "id": "d1",
+      "title": "Q3 2026 revenue presentation",
+      "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/XaBcZxt5bk9LlGo__LVMHQ32026presentation.pdf",
+      "date": "2026-10-12",
+      "scope": "group",
+      "sha256": "8c29b1d6c17357703497fdbc5bf2ab1630a8706670e38a619005b6fbf11f575c",
+      "note": null,
+      "page_count": 28,
+      "read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        26,
+        27,
+        28
+      ],
+      "skipped": [],
+      "empty": [
+        7,
+        23,
+        25
+      ]
+    }
+  ],
+  "news": [],
+  "news_read": 25,
+  "news_error": null,
+  "facts": [
+    {
+      "id": "f1",
+      "source": "d1",
+      "page": 4,
+      "claim": "The group's revenue fell from 58 090 million euros to 57 148 million euros.",
+      "quote": "58 090 57 148 9M 2025 9M 2026",
+      "period": "9 months 2026",
+      "topic": "revenue",
+      "kind": "document"
+    },
+    {
+      "id": "f2",
+      "source": "d1",
+      "page": 26,
+      "claim": "The group's organic revenue rose 1% in the latest quarter shown, after a 3% rise in the quarter before.",
+      "quote": "Total LVMH +1% +3% +2% +1% +2%",
+      "period": "Q3 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f3",
+      "source": "d1",
+      "page": 27,
+      "claim": "Organic revenue in Fashion & Leather Goods fell 5%, after a 1% rise in the quarter before.",
+      "quote": "Fashion & Leather Goods - 2% +1% - 1% - 5% - 2%",
+      "period": "Q3 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f4",
+      "source": "d1",
+      "page": 12,
+      "claim": "Fashion & Leather Goods revenue fell from 27 611 million euros to 26 391 million euros.",
+      "quote": "27 611 26 391 9M 2025 9M 2026",
+      "period": "9 months 2026",
+      "topic": "revenue",
+      "kind": "document"
+    },
+    {
+      "id": "f5",
+      "source": "d1",
+      "page": 28,
+      "claim": "Fashion & Leather Goods was the group's largest business, with 26 391 million euros of the group's 57 148 million euros of revenue.",
+      "quote": "9M 2026 2 229 1 798 4 027 26 391 5 922 7 725 12 476 607 57 148",
+      "period": "9M 2026",
+      "topic": "revenue",
+      "kind": "document"
+    },
+    {
+      "id": "f6",
+      "source": "d1",
+      "page": 27,
+      "claim": "Organic revenue in Fashion & Leather Goods had already fallen 2% in the same quarter a year earlier.",
+      "quote": "Fashion & Leather Goods - 5% - 9% - 7% - 2% - 6%",
+      "period": "Q3 2025",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f7",
+      "source": "d1",
+      "page": 26,
+      "claim": "The group's organic revenue in Asia excluding Japan fell 5%, after a 4% rise in the quarter before.",
+      "quote": "Asia ( excl . Japan) +7% +4% +6% - 5% +3%",
+      "period": "Q3 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f8",
+      "source": "d1",
+      "page": 26,
+      "claim": "The group's organic revenue in the United States rose 5%.",
+      "quote": "United States +3% +6% +4% +5% +4%",
+      "period": "Q3 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f9",
+      "source": "d1",
+      "page": 26,
+      "claim": "The group's organic revenue in Europe rose 4%, after 0% in the quarter before.",
+      "quote": "Europe - 3% 0% - 1% +4% 0%",
+      "period": "Q3 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f10",
+      "source": "d1",
+      "page": 5,
+      "claim": "Asia excluding Japan made up 27% of the group's revenue, the same share as a year earlier.",
+      "quote": "ASIA ( excl . Japan) 27% vs 27% over 9M 2025",
+      "period": "9 months 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f11",
+      "source": "d1",
+      "page": 12,
+      "claim": "The group describes Fashion & Leather Goods as having solid growth in the US but weaker Chinese demand.",
+      "quote": "Solid growth in US, weaker Chinese demand",
+      "period": "9 months 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f12",
+      "source": "d1",
+      "page": 13,
+      "claim": "The group says Louis Vuitton had a one-off logistic problem in Q3.",
+      "quote": "logistic problem in Q3 for Louis Vuitton",
+      "period": "Q3 2026",
+      "topic": "supply",
+      "kind": "document"
+    },
+    {
+      "id": "f13",
+      "source": "d1",
+      "page": 13,
+      "claim": "The group reports good growth at Christian Dior Couture over 9 months.",
+      "quote": "Christian Dior Couture ⎯ Good growth over 9 months",
+      "period": "9 months 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f14",
+      "source": "d1",
+      "page": 13,
+      "claim": "The group says Jonathan Anderson's collections at Christian Dior Couture are a success.",
+      "quote": "Success of Jonathan Anderson’s collections",
+      "period": "Q3 2026",
+      "topic": "products",
+      "kind": "document"
+    },
+    {
+      "id": "f15",
+      "source": "d1",
+      "page": 3,
+      "claim": "The group reports a strong performance at Loro Piana.",
+      "quote": "Strong performance of Loro Piana",
+      "period": "Q3 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f16",
+      "source": "d1",
+      "page": 18,
+      "claim": "Watches & Jewelry revenue rose from 7 409 million euros to 7 725 million euros.",
+      "quote": "7 409 7 725 9M 2025 9M 2026",
+      "period": "9 months 2026",
+      "topic": "revenue",
+      "kind": "document"
+    },
+    {
+      "id": "f17",
+      "source": "d1",
+      "page": 27,
+      "claim": "Organic revenue in Watches & Jewelry rose 6%, slower than the 11% rise in the quarter before.",
+      "quote": "Watches & Jewelry +7% +11% +9% +6% +8%",
+      "period": "Q3 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f18",
+      "source": "d1",
+      "page": 19,
+      "claim": "The group is continuing to renovate Tiffany & Co.'s store network.",
+      "quote": "Continued store network renovation",
+      "period": "Q3 2026",
+      "topic": "stores",
+      "kind": "document"
+    },
+    {
+      "id": "f19",
+      "source": "d1",
+      "page": 27,
+      "claim": "Organic revenue in Selective Retailing, which includes Sephora, rose 8%, faster than the 6% rise in the quarter before.",
+      "quote": "Selective Retailing +4% +6% +5% +8% +6%",
+      "period": "Q3 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f20",
+      "source": "d1",
+      "page": 22,
+      "claim": "The group reports strong growth for Sephora and a sale of assets by DFS.",
+      "quote": "Strong growth for Sephora; sale of assets by DFS",
+      "period": "Q3 2026",
+      "topic": "investment",
+      "kind": "document"
+    },
+    {
+      "id": "f21",
+      "source": "d1",
+      "page": 22,
+      "claim": "Sephora entered the Belgian and Croatian markets.",
+      "quote": "Market entries in Belgium and Croatia",
+      "period": "Q3 2026",
+      "topic": "stores",
+      "kind": "document"
+    },
+    {
+      "id": "f22",
+      "source": "d1",
+      "page": 27,
+      "claim": "Organic revenue in Perfumes & Cosmetics rose 1%, after a 1% fall in the quarter before.",
+      "quote": "Perfumes & Cosmetics 0% - 1% 0% +1% 0%",
+      "period": "Q3 2026",
+      "topic": "beauty",
+      "kind": "document"
+    },
+    {
+      "id": "f23",
+      "source": "d1",
+      "page": 15,
+      "claim": "Perfumes & Cosmetics revenue fell from 6 040 million euros to 5 922 million euros.",
+      "quote": "6 040 5 922 9M 2025 9M 2026",
+      "period": "9 months 2026",
+      "topic": "beauty",
+      "kind": "document"
+    },
+    {
+      "id": "f24",
+      "source": "d1",
+      "page": 3,
+      "claim": "The group reports a good performance by Parfums Christian Dior and Guerlain.",
+      "quote": "Good performance of Parfums Christian Dior and Guerlain",
+      "period": "Q3 2026",
+      "topic": "beauty",
+      "kind": "document"
+    },
+    {
+      "id": "f25",
+      "source": "d1",
+      "page": 27,
+      "claim": "Organic revenue in Wines & Spirits rose 6%, after a 5% rise in the quarter before.",
+      "quote": "Wines & Spirits +5% +5% +5% +6% +5%",
+      "period": "Q3 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f26",
+      "source": "d1",
+      "page": 10,
+      "claim": "The group reports positive momentum for Hennessy in China.",
+      "quote": "Positive momentum for Hennessy in China",
+      "period": "9M 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f27",
+      "source": "d1",
+      "page": 24,
+      "claim": "The group's stated outlook is to strengthen its icons further and enhance brand desirability.",
+      "quote": "Further strengthen our icons and enhance brand desirability",
+      "period": "2026 outlook",
+      "topic": "outlook",
+      "kind": "document"
+    },
+    {
+      "id": "f28",
+      "source": "d1",
+      "page": 24,
+      "claim": "The group lists operational efficiency among its outlook priorities.",
+      "quote": "Operational efficiency",
+      "period": "2026 outlook",
+      "topic": "outlook",
+      "kind": "document"
+    }
+  ],
+  "removed": [
+    {
+      "id": "f29",
+      "source": "headlines",
+      "page": 0,
+      "claim": "Reuters reports that Louis Vuitton's incoming CEO faces a race to revive falling sales.",
+      "quote": "Louis Vuitton's incoming CEO faces a race to revive falling sales",
+      "period": "",
+      "topic": "leadership",
+      "reason": "unknown source"
+    },
+    {
+      "id": "f30",
+      "source": "headlines",
+      "page": 0,
+      "claim": "The Business of Fashion reports that Louis Vuitton is betting on a Hong Kong megastore to revive China sales.",
+      "quote": "Louis Vuitton Bets on Hong Kong Megastore to Revive China Sales",
+      "period": "",
+      "topic": "stores",
+      "reason": "unknown source"
+    },
+    {
+      "id": "f31",
+      "source": "headlines",
+      "page": 0,
+      "claim": "Jeweller Magazine reports that Arnault is extending his grip on LVMH as succession speculation intensifies.",
+      "quote": "Arnault extends grip on LVMH as succession speculation intensifies",
+      "period": "",
+      "topic": "leadership",
+      "reason": "unknown source"
+    },
+    {
+      "id": "f32",
+      "source": "headlines",
+      "page": 0,
+      "claim": "Investing.com reports that Barclays downgraded LVMH stock on luxury sector concerns and cut its price target to €410.",
+      "quote": "LVMH stock rating downgraded by Barclays on luxury sector concerns, price target cut to €410",
+      "period": "",
+      "topic": "risk",
+      "reason": "unknown source"
+    },
+    {
+      "id": "f33",
+      "source": "headlines",
+      "page": 0,
+      "claim": "Bloomberg.com reports that Zara's owner topped LVMH in market value for the first time since 2017.",
+      "quote": "Zara Owner Tops LVMH in Market Value for First Time Since 2017",
+      "period": "",
+      "topic": "risk",
+      "reason": "unknown source"
+    },
+    {
+      "id": "f34",
+      "source": "headlines",
+      "page": 0,
+      "claim": "La conceria.it reports that LVMH has officially given up on Armani.",
+      "quote": "LVMH officially gives up on Armani: it has other problems to solve",
+      "period": "",
+      "topic": "investment",
+      "reason": "unknown source"
+    },
+    {
+      "id": "f35",
+      "source": "headlines",
+      "page": 0,
+      "claim": "Harici reports that luxury brands are cutting stores in China as demand slows.",
+      "quote": "Luxury brands cut stores in China as demand slows",
+      "period": "",
+      "topic": "stores",
+      "reason": "unknown source"
+    }
+  ],
+  "judgments": [
+    {
+      "section": "goals",
+      "text": "LVMH's main aim appears to be protecting the long-term appeal of its brands, with growth expected to follow. Its outlook talks about icons and desirability and gives no sales target in the pages supplied.",
+      "fact_ids": [
+        "f27",
+        "f28"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "goals",
+      "text": "Restoring growth in Fashion & Leather Goods is probably the most urgent goal, because it is the largest business and it is shrinking. Listing operational efficiency as a priority suggests LVMH also wants to protect profit while sales are soft.",
+      "fact_ids": [
+        "f3",
+        "f5",
+        "f28"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "assumptions",
+      "text": "LVMH seems to believe new designers and refreshed icons will bring customers back. That could be a blind spot if the problem is weak Chinese demand, which new products alone may not fix.",
+      "fact_ids": [
+        "f7",
+        "f11",
+        "f14",
+        "f27"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "assumptions",
+      "text": "LVMH blames China's economy and a one-off logistics problem for part of the weakness. But Fashion & Leather Goods was already falling a year earlier, so the trouble may run deeper than those explanations suggest.",
+      "fact_ids": [
+        "f3",
+        "f6",
+        "f11",
+        "f12"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "strategy",
+      "text": "LVMH competes as a broad portfolio, so jewelry, Sephora and drinks can grow while fashion falls. This kept the group's organic revenue growing despite the drop in its largest business.",
+      "fact_ids": [
+        "f2",
+        "f3",
+        "f17",
+        "f19",
+        "f25"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "strategy",
+      "text": "It is putting money and attention into showpiece stores and renovations, while selling DFS assets and reportedly walking away from Armani. That looks like a choice to back existing strengths over adding more brands.",
+      "fact_ids": [
+        "f18",
+        "f20"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "Jewelry and Sephora are real strengths, with solid organic growth in a weak luxury market. Dior Couture and Loro Piana also show that LVMH can still grow fashion brands.",
+      "fact_ids": [
+        "f13",
+        "f15",
+        "f17",
+        "f19"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "Its scale and spread of businesses suggest it could sustain a long fight, and rivals should not expect it to retreat quickly. The sources give no profit or cash figures, so this rests on revenue alone.",
+      "fact_ids": [
+        "f1",
+        "f5",
+        "f10"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "Beauty brands are a weaker spot than beauty retail: Perfumes & Cosmetics is roughly flat while the division that includes Sephora is growing well. Dior and Guerlain are named as good performers, which hints that smaller brands may be lagging.",
+      "fact_ids": [
+        "f19",
+        "f22",
+        "f23",
+        "f24"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "Louis Vuitton's incoming CEO will probably move early on product, stores and supply, given reported pressure to revive sales and the recent logistics problem.",
+      "fact_ids": [
+        "f12"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "In China, LVMH will likely favour fewer, larger landmark stores over wide coverage. The reported Hong Kong megastore points that way, though the report of store cuts covers luxury brands in general and not LVMH specifically.",
+      "fact_ids": [
+        "f7"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "Expect Sephora to keep entering new European markets, since it is growing strongly and has just entered Belgium and Croatia.",
+      "fact_ids": [
+        "f19",
+        "f20",
+        "f21"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "Louis Vuitton looks exposed during its handover, with reported falling sales, a leadership change and a recent logistics problem arriving close together. Customers and talent may be easier to win in this window.",
+      "fact_ids": [
+        "f12"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "LVMH depends heavily on Asia outside Japan, where growth has turned into decline. Hennessy's momentum in China suggests Chinese customers have not stopped spending, so the weakness may be partly specific to fashion.",
+      "fact_ids": [
+        "f7",
+        "f10",
+        "f11",
+        "f26"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "A reported downgrade, a slide in relative market value and succession speculation could distract leaders and add pressure for quick results. That would sit badly with a strategy built on patient brand building.",
+      "fact_ids": [
+        "f27"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "Go after Louis Vuitton's leather goods customers now, while its new CEO settles in. Lead with reliable availability and strong personal service, and focus on the US and Europe, where LVMH's own growth shows demand is healthy.",
+      "fact_ids": [
+        "f8",
+        "f9",
+        "f12"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "Do not try to outspend LVMH on landmark stores in China. Put effort into keeping existing Chinese clients close, and invest selectively until demand is clearer.",
+      "fact_ids": [
+        "f7"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "Avoid a head-on fight in jewelry unless you have a distinct offer, because LVMH has momentum and is still upgrading Tiffany stores. In beauty, challenge its smaller brands, but treat Sephora as a sales channel to work with as well as a competitor.",
+      "fact_ids": [
+        "f17",
+        "f18",
+        "f19",
+        "f22"
+      ],
+      "headline_only": false
+    }
+  ],
+  "removed_judgments": [],
+  "gaps": [
+    "Profit, margins and cash flow by business group, which are needed to judge how long LVMH could sustain a fight.",
+    "Revenue and growth for individual brands, especially Louis Vuitton, Dior Couture, Tiffany and Sephora.",
+    "Pricing: recent price rises, entry-level price points, and how much growth came from price versus volume.",
+    "How Chinese customers are spending at home compared with when they travel, and how that differs by brand.",
+    "The size, cause and current status of the Louis Vuitton logistics problem.",
+    "The incoming Louis Vuitton CEO's plans, and the group's succession plan, beyond what headlines suggest."
+  ],
+  "changes": {
+    "since": null,
+    "new_documents": [],
+    "changed_documents": [],
+    "removed_documents": [],
+    "new_headlines": [],
+    "new_headline_count": 0,
+    "news_compared": false
+  }
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "id": "kering-01",
+    "fact": "Q3 2026 revenue was €3,345m, down 1% comparable",
+    "must_match": [
+      [
+        "3,345",
+        "3.3"
+      ],
+      [
+        "1%",
+        "stable"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue press release",
+      "page": 1
+    }
+  },
+  {
+    "id": "kering-02",
+    "fact": "Gucci Q3 revenue was €1,291m, down 6% comparable",
+    "must_match": [
+      "Gucci",
+      [
+        "1,291",
+        "1.29",
+        "1.3"
+      ],
+      "6%"
+    ],
+    "source": {
+      "document": "Q3 2026 revenue press release",
+      "page": 3
+    }
+  },
+  {
+    "id": "kering-03",
+    "fact": "Gucci retail sales fell 9% comparable",
+    "must_match": [
+      "Gucci",
+      "9%",
+      [
+        "retail",
+        "directly operated"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue press release",
+      "page": 3
+    }
+  },
+  {
+    "id": "kering-04",
+    "fact": "Kering Jewelry grew 11% comparable to €239m",
+    "must_match": [
+      [
+        "Jewelry",
+        "Jewellery"
+      ],
+      [
+        "11%",
+        "12%",
+        "239"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue press release",
+      "page": 3
+    }
+  },
+  {
+    "id": "kering-05",
+    "fact": "Kering Eyewear grew 4% comparable to €373m",
+    "must_match": [
+      "Eyewear",
+      [
+        "4%",
+        "6%",
+        "373"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue press release",
+      "page": 3
+    }
+  },
+  {
+    "id": "kering-06",
+    "fact": "105 net store closures in nine months",
+    "must_match": [
+      "105"
+    ],
+    "source": {
+      "document": "Q3 2026 revenue press release",
+      "page": 2
+    }
+  },
+  {
+    "id": "kering-07",
+    "fact": "At least 125 net closures are planned for 2026",
+    "must_match": [
+      "125"
+    ],
+    "source": {
+      "document": "Q3 2026 revenue press release",
+      "page": 2
+    }
+  },
+  {
+    "id": "kering-08",
+    "fact": "50-year beauty licence between Gucci and L’Oréal",
+    "must_match": [
+      [
+        "50-year",
+        "50 year"
+      ],
+      [
+        "Oréal",
+        "Oreal"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue press release",
+      "page": 5
+    }
+  },
+  {
+    "id": "kering-09",
+    "fact": "Saint Laurent creative director Anthony Vaccarello is leaving",
+    "must_match": [
+      "Vaccarello"
+    ],
+    "source": {
+      "document": "Q3 2026 revenue press release",
+      "page": 5
+    }
+  },
+  {
+    "id": "kering-10",
+    "fact": "Kering confirms its goal of a higher recurring operating margin in 2026",
+    "must_match": [
+      "margin",
+      "2026",
+      [
+        "objective",
+        "goal",
+        "aim",
+        "aims",
+        "target",
+        "targets",
+        "improve",
+        "improving",
+        "improvement",
+        "confirms"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue press release",
+      "page": 4
+    }
+  }
+]

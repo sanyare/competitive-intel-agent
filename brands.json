@@ -1,0 +1,80 @@
+{
+  "hermes": {
+    "name": "Hermès",
+    "group": "Hermès International",
+    "query": "Hermès luxury when:90d",
+    "documents": [
+      {
+        "title": "Q3 2026 revenue report",
+        "date": "2026-10-22",
+        "scope": "group",
+        "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-10/1792602512/hermes_20261022_revenue_q3_en.pdf"
+      }
+    ]
+  },
+  "lvmh": {
+    "name": "LVMH",
+    "group": "LVMH",
+    "query": "LVMH luxury when:90d",
+    "documents": [
+      {
+        "title": "Q3 2026 revenue presentation",
+        "date": "2026-10-12",
+        "scope": "group",
+        "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/XaBcZxt5bk9LlGo__LVMHQ32026presentation.pdf"
+      }
+    ]
+  },
+  "kering": {
+    "name": "Kering",
+    "group": "Kering",
+    "query": "Kering Gucci luxury when:90d",
+    "documents": [
+      {
+        "title": "Q3 2026 revenue press release",
+        "date": "2026-10-22",
+        "scope": "group",
+        "url": "https://www.kering.com/api/download-file/?path=20261022_Kering_Q3_26_Press_release_12bc3645e3.pdf"
+      }
+    ]
+  },
+  "richemont": {
+    "name": "Richemont",
+    "group": "Richemont",
+    "query": "Richemont Cartier luxury when:90d",
+    "documents": [
+      {
+        "title": "FY27 interim results announcement",
+        "date": "2026-11-13",
+        "scope": "group",
+        "url": "https://www.richemont.com/media/ztpd2qqu/ad-hoc-announcement-pursuant-to-art-53-lr-fy27-interim-results-en.pdf"
+      }
+    ]
+  },
+  "loreal": {
+    "name": "L'Oréal",
+    "group": "L'Oréal",
+    "query": "L'Oréal beauty when:90d",
+    "documents": [
+      {
+        "title": "Sales at 30 September 2026",
+        "date": "2026-10-22",
+        "scope": "group",
+        "url": "https://www.loreal-finance.com/sites/default/files/2026-10/CP_9M26_EN%2022.10%2016h.pdf"
+      }
+    ]
+  },
+  "estee-lauder": {
+    "name": "Estée Lauder",
+    "group": "The Estée Lauder Companies",
+    "query": "Estée Lauder beauty when:90d",
+    "documents": [
+      {
+        "title": "Form 10-Q, quarter to 30 September 2026",
+        "date": "2026-11-02",
+        "scope": "group",
+        "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/investors/investor-resources/toolkit/10-q-02112026.pdf"
+      }
+    ]
+  }
+}

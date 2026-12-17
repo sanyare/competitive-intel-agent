@@ -1,0 +1,633 @@
+{
+  "slug": "richemont",
+  "name": "Richemont",
+  "group": "Richemont",
+  "generated_at": "2026-12-17T07:13:10+00:00",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.34807639999999995,
+  "seconds": 69.9,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 8917,
+    "cache_read_input_tokens": 1682,
+    "cache_creation_input_tokens": 21174
+  },
+  "budget": 60000,
+  "documents": [
+    {
+      "id": "d1",
+      "title": "FY27 interim results announcement",
+      "url": "https://www.richemont.com/media/ztpd2qqu/ad-hoc-announcement-pursuant-to-art-53-lr-fy27-interim-results-en.pdf",
+      "date": "2026-11-13",
+      "scope": "group",
+      "sha256": "6048b1b7c9d2a706b8cb3fd6290e9e2abda75827d2f70b4ccb479726fa5b99da",
+      "note": null,
+      "page_count": 15,
+      "read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "skipped": [],
+      "empty": []
+    }
+  ],
+  "news": [
+    {
+      "id": "n1",
+      "title": "Richemont Ends Its Efforts to Buy De Beers Share – Sources",
+      "outlet": "Rapaport",
+      "date": "2026-12-08",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUWpzWFpvNkFCZldkQmdUaGxTaG9jUzV5R3NsWkZCdnF1bmU1R0RqbjV6TVo1RVF2WVhRQWFFNWlLdnlnekNMQUY5UThVWWloY0tsd2NqSDBqalJIeHc0M29uaWs5bGRhVDJ5Y0NJaG5lNnF1Mm5kMjJmM193Umx5X2NHcnVvQzNSNWdB?oc=5"
+    },
+    {
+      "id": "n11",
+      "title": "South African billionaire Johann Rupert’s Cartier empire delivers $2.8 billion profit and builds an $8.6 billion cash pile—but shares fall 9% over jewellery slowdown fears",
+      "outlet": "Business Insider Africa",
+      "date": "2026-11-13",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZmxuNWxnWDBkb0hOX3EyY3FoQU44bjFYVTlFYWdPUklSTVR2aFhXUG5LUUNIVUQzVjNLZHEtaV9sR2dkSktZdllZa3JZUm44X3Q3MUVoR3Y5ZlI1Q1E0dVNzYTNPcU1UUV92clR1ZndfX2xDWmh0TlFNbjVYaDhUN1NnclRQSF81eldobFl1Ujl4QlFXTTRYU09wdlRjaUcxNVQ0M2JHTklkd19xajZFWE5LZmZYdUJ5U29lZXlqZ0ZEanUzbjVEdV9nSEs2WmRVVFdWZg?oc=5"
+    },
+    {
+      "id": "n21",
+      "title": "Hermès and Cartier’s Last Reliable Shoppers Are Retreating in China",
+      "outlet": "Bloomberg",
+      "date": "2026-10-23",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTVRTVVRtR0FDZjlkVHppck16VHRKMWRleTNwd2EwbzBoa3lFRzdqc3lYZXNhMEFTeWVndVZOZVI1aVpUaTlUb205VGRCb0dGaUZ0RGFDUElISlhfM0psYWdCMEhTdWx1cV8ydndRQ2lpbzBQS2VsNGdKR0djMVo5YmhodTZ2V0lWaExHczlvX2RYbUFjdjdMRDZtanFKU2lrSnZLN0ZJR0YyT0YtSzlpbjgtZTQ?oc=5"
+    }
+  ],
+  "news_read": 25,
+  "news_error": null,
+  "facts": [
+    {
+      "id": "f1",
+      "source": "d1",
+      "page": 1,
+      "claim": "Group sales were € 12.3 billion, up by 17% at constant rates and 16% at actual rates, with Q2 growth of 13%.",
+      "quote": "Group sales at € 12.3 billion, up by 17% at constant rates (+16% actual), including sustained Q2 growth of +13%",
+      "period": "six months ended 30 September 2026",
+      "topic": "revenue",
+      "kind": "document"
+    },
+    {
+      "id": "f2",
+      "source": "d1",
+      "page": 10,
+      "claim": "The group's total sales were € 6 329m, up from € 5 412m, a rise of 20% at constant exchange rates and 17% at actual rates.",
+      "quote": "Total   6 329  5 412  +20%  +17%",
+      "period": "April-June, Q1-27",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f3",
+      "source": "d1",
+      "page": 10,
+      "claim": "The group's total sales were € 5 953m, up from € 5 207m, a rise of 13% at constant exchange rates and 14% at actual rates.",
+      "quote": "Total   5 953  5 207  +13%  +14%",
+      "period": "July-September, Q2-27",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f4",
+      "source": "d1",
+      "page": 10,
+      "claim": "Jewellery Maisons sales were € 4 732m, up from € 3 914m, a rise of 24% at constant exchange rates and 21% at actual rates.",
+      "quote": "Jewellery Maisons  4 732  3 914  +24%  +21%",
+      "period": "April-June, Q1-27",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f5",
+      "source": "d1",
+      "page": 8,
+      "claim": "Jewellery Maisons sales rose 14% at constant exchange rates in the second quarter, against an elevated comparative of +17%.",
+      "quote": "The second quarter saw continued momentum with a 14% rise at constant exchange rates against a particularly elevated comparative of +17% in the prior year period.",
+      "period": "second quarter",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f6",
+      "source": "d1",
+      "page": 8,
+      "claim": "The Jewellery Maisons' operating result was € 3 229m, up 27% from € 2 539m.",
+      "quote": "Operating result  3 229  2 539  +27%",
+      "period": "Six months to 30 September 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f7",
+      "source": "d1",
+      "page": 8,
+      "claim": "Excluding positive tariff-related one-time items, the Jewellery Maisons' operating margin was 33.4%, up by 60 basis points.",
+      "quote": "Excluding positive tariff-related one-time items, operating margin was 33.4%, up by 60 basis points versus the prior-year period.",
+      "period": "Six months to 30 September 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f9",
+      "source": "d1",
+      "page": 1,
+      "claim": "The group's operating margin was 25.5%, up by 330bps, or 23.6%, up by 140bps, excluding the positive contribution from one-time items.",
+      "quote": "Operating margin at 25.5%, up by 330bps; 23.6% (+140bps) excluding the positive contribution from one-time",
+      "period": "six-month period ended 30 September 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f10",
+      "source": "d1",
+      "page": 4,
+      "claim": "Excluding the positive tariff-related contribution, the group's gross margin was down 70 basis points.",
+      "quote": "Excluding this positive contribution, gross margin was down 70 basis points compared to the prior-year period.",
+      "period": "six months ended 30 September 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f11",
+      "source": "d1",
+      "page": 4,
+      "claim": "Higher production costs, largely from raw materials and notably gold, were mostly offset by price increases and a positive sales mix.",
+      "quote": "Increased production costs, largely due to higher raw material prices (notably gold), were mostly offset by the combined effect of price increases over the past year and a positive sales mix.",
+      "period": "six months ended 30 September 2026",
+      "topic": "pricing",
+      "kind": "document"
+    },
+    {
+      "id": "f12",
+      "source": "d1",
+      "page": 8,
+      "claim": "The Jewellery Maisons say they kept a measured pricing approach while investing in craftsmanship, manufacturing and communication.",
+      "quote": "the Jewellery Maisons maintained their measured pricing approach and continued to nurture growth prospects by consistently investing in craftsmanship, manufacturing and communication.",
+      "period": "Six months to 30 September 2026",
+      "topic": "pricing",
+      "kind": "document"
+    },
+    {
+      "id": "f13",
+      "source": "d1",
+      "page": 8,
+      "claim": "Specialist Watchmakers sales were € 1 706m, up 9% from € 1 558m.",
+      "quote": "Sales  1 706  1 558  +9%",
+      "period": "Six months to 30 September 2026",
+      "topic": "revenue",
+      "kind": "document"
+    },
+    {
+      "id": "f14",
+      "source": "d1",
+      "page": 8,
+      "claim": "The Specialist Watchmakers' operating margin was 8.8%, up 560 bps from 3.2%.",
+      "quote": "Operating margin  8.8%  3.2%  +560 bps",
+      "period": "Six months to 30 September 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f15",
+      "source": "d1",
+      "page": 8,
+      "claim": "Specialist Watchmakers sales in Asia Pacific were broadly stable, as soft demand in China was offset by growth elsewhere in the region.",
+      "quote": "In Asia Pacific, sales were broadly stable across the period under review, as continued soft demand in China was offset by growth elsewhere in the region.",
+      "period": "Six months to 30 September 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f16",
+      "source": "d1",
+      "page": 9,
+      "claim": "The 'Other' business area, which includes the Fashion & Accessories Maisons, made a € 12 million operating loss.",
+      "quote": "The business area posted a € 12 million operating loss.",
+      "period": "Six months to 30 September 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f17",
+      "source": "d1",
+      "page": 9,
+      "claim": "Excluding positive tariff-related one-time items, the operating loss in the 'Other' business area was broadly stable.",
+      "quote": "Excluding positive tariff-related one-time items, the operating loss was broadly stable compared to the prior-year period.",
+      "period": "Six months to 30 September 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f18",
+      "source": "d1",
+      "page": 6,
+      "claim": "Sales in the Americas were € 3 206m, up 23% from € 2 600m at both constant and actual exchange rates, and made up 26% of group sales.",
+      "quote": "Americas  3 206  2 600  +23%  +23%  26%",
+      "period": "Six months to 30 September 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f19",
+      "source": "d1",
+      "page": 6,
+      "claim": "Second quarter sales in the Americas grew by 19%, the eleventh consecutive quarter of double-digit growth.",
+      "quote": "Second quarter sales grew by 19%, marking the eleventh consecutive quarter of double-digit growth.",
+      "period": "second quarter",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f20",
+      "source": "d1",
+      "page": 6,
+      "claim": "Sales in Japan were € 1 216m, up from € 1 027m, a rise of 30% at constant exchange rates and 18% at actual rates, and made up 10% of group sales.",
+      "quote": "Japan  1 216  1 027  +30%  +18%  10%",
+      "period": "Six months to 30 September 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f21",
+      "source": "d1",
+      "page": 6,
+      "claim": "Combined sales in China, Hong Kong and Macau grew by 7% in the first half, but rose only modestly in the second quarter amid persistent softness in Mainland China.",
+      "quote": "China, Hong Kong and Macau combined grew by 7% in the first half, with a modest increase in sales in the second quarter despite persistent softness in Mainland China.",
+      "period": "six months to 30 September 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f22",
+      "source": "d1",
+      "page": 6,
+      "claim": "Middle East & Africa sales fell by 7% in the second quarter, against a high 22% comparative.",
+      "quote": "As geopolitical tensions escalated throughout the summer, sales fell by 7% in the second quarter against a high 22% comparative",
+      "period": "second quarter",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f23",
+      "source": "d1",
+      "page": 7,
+      "claim": "Retail was the largest contributor to group sales, with 1 395 directly operated boutiques.",
+      "quote": "Retail continued to be the largest contributor to Group sales with 1 395 directly operated boutiques.",
+      "period": "six months to 30 September 2026",
+      "topic": "stores",
+      "kind": "document"
+    },
+    {
+      "id": "f24",
+      "source": "d1",
+      "page": 4,
+      "claim": "The share of the group's sales made direct to clients increased to 78%, up from 76%.",
+      "quote": "sales increased to 78%, up from 76% in the prior-year period.",
+      "period": "six months ended 30 September 2026",
+      "topic": "stores",
+      "kind": "document"
+    },
+    {
+      "id": "f25",
+      "source": "d1",
+      "page": 8,
+      "claim": "The Jewellery Maisons continued to upgrade their stores through selective openings, targeted renovations and key relocations.",
+      "quote": "The Jewellery Maisons continued to upgrade their store network through selective openings, targeted renovations and key relocations.",
+      "period": "Six months to 30 September 2026",
+      "topic": "stores",
+      "kind": "document"
+    },
+    {
+      "id": "f26",
+      "source": "d1",
+      "page": 4,
+      "claim": "The group's communication expenses grew by 14%, with the increase mostly led by the Jewellery Maisons.",
+      "quote": "Communication expenses grew by 14%, the increase being mostly led by Jewellery Maisons.",
+      "period": "six months ended 30 September 2026",
+      "topic": "investment",
+      "kind": "document"
+    },
+    {
+      "id": "f27",
+      "source": "d1",
+      "page": 1,
+      "claim": "The group's net cash position was € 7 729m, up from € 6 519m.",
+      "quote": "Net cash position € 7 729 m € 6 519 m",
+      "period": "Six months ended 30 September 2026",
+      "topic": "investment",
+      "kind": "document"
+    },
+    {
+      "id": "f28",
+      "source": "d1",
+      "page": 5,
+      "claim": "The group's dividend cash outflow was € 2 679 million, an increase of € 791 million.",
+      "quote": "The overall dividend cash outflow in the period amounted to € 2 679 million, an increase of € 791 million",
+      "period": "six-month period ended 30 September 2026",
+      "topic": "investment",
+      "kind": "document"
+    },
+    {
+      "id": "f29",
+      "source": "d1",
+      "page": 5,
+      "claim": "The group's inventory rotation was 16.1 months, down from 18.1 months.",
+      "quote": "inventory rotation represented 16.1 months, down from 18.1 months in September 2025.",
+      "period": "30 September 2026",
+      "topic": "supply",
+      "kind": "document"
+    },
+    {
+      "id": "f30",
+      "source": "d1",
+      "page": 9,
+      "claim": "The group kept reshaping its fashion store network, including closing some dunhill stores in China.",
+      "quote": "the reshaping of the store network continued, notably with the targeted closing of some dunhill stores in China",
+      "period": "Six months to 30 September 2026",
+      "topic": "stores",
+      "kind": "document"
+    },
+    {
+      "id": "f31",
+      "source": "d1",
+      "page": 2,
+      "claim": "The Chairman describes a recent Board appointment as an important step in the group's long-term succession planning.",
+      "quote": "This appointment is an important step in our long-term succession planning",
+      "period": "September 2026",
+      "topic": "leadership",
+      "kind": "document"
+    },
+    {
+      "id": "f32",
+      "source": "d1",
+      "page": 3,
+      "claim": "The group expects the macroeconomic and geopolitical environment to remain volatile for the foreseeable future.",
+      "quote": "we expect the macroeconomic and geopolitical environment to remain volatile for the foreseeable future.",
+      "period": "",
+      "topic": "outlook",
+      "kind": "document"
+    },
+    {
+      "id": "f33",
+      "source": "n1",
+      "page": 0,
+      "claim": "Rapaport reports, citing sources, that Richemont has ended its efforts to buy a De Beers share.",
+      "quote": "Richemont Ends Its Efforts to Buy De Beers Share – Sources",
+      "period": "",
+      "topic": "supply",
+      "kind": "headline"
+    },
+    {
+      "id": "f34",
+      "source": "n11",
+      "page": 0,
+      "claim": "Business Insider Africa reports that Richemont's shares fell 9% over fears of a jewellery slowdown.",
+      "quote": "shares fall 9% over jewellery slowdown fears",
+      "period": "",
+      "topic": "risk",
+      "kind": "headline"
+    },
+    {
+      "id": "f35",
+      "source": "n21",
+      "page": 0,
+      "claim": "Bloomberg reports that the last reliable shoppers of Hermès and Cartier are retreating in China.",
+      "quote": "Hermès and Cartier’s Last Reliable Shoppers Are Retreating in China",
+      "period": "",
+      "topic": "risk",
+      "kind": "headline"
+    }
+  ],
+  "removed": [
+    {
+      "id": "f8",
+      "source": "d1",
+      "page": 11,
+      "claim": "The group's operating profit was € 3 129m, up from € 2 358m.",
+      "quote": "Operating profit   3 129",
+      "period": "Six months to 30 September 2026",
+      "topic": "profitability",
+      "reason": "number 2 358m is not in the quote"
+    }
+  ],
+  "judgments": [
+    {
+      "section": "goals",
+      "text": "Richemont appears to want long-run brand strength more than the highest possible short-term margin. It accepted some gross margin pressure and kept raising communication spending instead of cutting back.",
+      "fact_ids": [
+        "f10",
+        "f12",
+        "f26"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "goals",
+      "text": "It also wants to reward shareholders and keep a large cash reserve at the same time. The sharply higher dividend suggests it sees no urgent need to save cash for a major acquisition.",
+      "fact_ids": [
+        "f27",
+        "f28"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "assumptions",
+      "text": "Management seems to believe that demand for its jewellery icons will hold up through volatility if it prices with restraint and keeps investing. The blind spot is that slower jewellery growth could be read as a tough comparison when it may be the start of a cooler market.",
+      "fact_ids": [
+        "f4",
+        "f5",
+        "f12",
+        "f32",
+        "f34"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "assumptions",
+      "text": "It seems to treat weakness in Mainland China as something growth elsewhere can cover. That has worked so far, but it depends on the Americas and Japan staying strong.",
+      "fact_ids": [
+        "f15",
+        "f18",
+        "f20",
+        "f21"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "strategy",
+      "text": "Richemont competes through jewellery first, backed by its own stores and heavy brand communication. The rising direct-to-client share gives it more control over price, service and client relationships.",
+      "fact_ids": [
+        "f6",
+        "f23",
+        "f24",
+        "f26"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "strategy",
+      "text": "Its actions broadly match its talk of discipline: it opens and upgrades jewellery stores selectively while closing weaker fashion stores. Price rises have still done much of the work in absorbing gold costs, so 'measured' does not mean prices are standing still.",
+      "fact_ids": [
+        "f11",
+        "f12",
+        "f25",
+        "f30"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "Its greatest strength is jewellery, which combines very high margins with strong growth. The division's operating result is larger than the whole group's operating profit, so it carries everything else.",
+      "fact_ids": [
+        "f6",
+        "f7"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "It could sustain a long fight in stores, marketing or product, given its net cash and faster stock rotation. A rival should not expect to outspend it or wear it down.",
+      "fact_ids": [
+        "f27",
+        "f29"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "It is much weaker outside jewellery. Watches are recovering well but still earn a modest margin, and the fashion-led 'Other' area makes a loss that barely changed once tariff items are removed.",
+      "fact_ids": [
+        "f14",
+        "f16",
+        "f17"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "It will probably keep putting store and communication money into the Jewellery Maisons, especially in the Americas, because that is where profit and dependable growth meet.",
+      "fact_ids": [
+        "f6",
+        "f18",
+        "f19",
+        "f25",
+        "f26"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "If gold stays expensive, further selective price rises look likely, because underlying gross margin is already slipping. Management will probably keep them moderate to protect its claim of lasting value.",
+      "fact_ids": [
+        "f10",
+        "f11",
+        "f12"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "More pruning of weak fashion stores is plausible. A large move into diamond mining looks less likely for now, if the report that it dropped its De Beers effort is right.",
+      "fact_ids": [
+        "f17",
+        "f30",
+        "f33"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "Reliance on jewellery is the main exposure: growth there slowed between quarters, and the share price reaction suggests investors are sensitive to it. The slower quarter did face a demanding comparison, so this is a warning sign and not proof of decline.",
+      "fact_ids": [
+        "f4",
+        "f5",
+        "f6",
+        "f34"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "The headline margin gain flatters the business, because tariff-related items helped and underlying gross margin fell. Profit growth now leans on sales growth, so a slowdown would hurt more than the headline suggests.",
+      "fact_ids": [
+        "f9",
+        "f10"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "China and the Middle East are soft spots. Local shoppers who are pulling back, or tourists who are not travelling, leave openings for rivals with strong local client relationships.",
+      "fact_ids": [
+        "f21",
+        "f22",
+        "f35"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "Do not attack Cartier and Van Cleef & Arpels head-on with spending. Build a small number of recognisable jewellery lines of your own, and hold entry prices steady where Richemont's gold-driven increases open a gap.",
+      "fact_ids": [
+        "f11",
+        "f12",
+        "f26",
+        "f27"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "Put leather goods, fashion and accessories first, since this is where Richemont is weakest and is closing some stores. Pursue the sites and clients it gives up in China, but only where local demand justifies the cost.",
+      "fact_ids": [
+        "f16",
+        "f17",
+        "f21",
+        "f30"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "Defend top clients in the Americas and Japan now with private events, service and early access to new pieces, because Richemont's momentum there is strong. Track its quarterly jewellery growth as the trigger for pushing harder.",
+      "fact_ids": [
+        "f5",
+        "f18",
+        "f19",
+        "f20"
+      ],
+      "headline_only": false
+    }
+  ],
+  "removed_judgments": [],
+  "gaps": [
+    "Sales, growth and profit for each Maison, especially Cartier and Van Cleef & Arpels, which are only reported together.",
+    "How much sales growth came from price rises, how much from volume and how much from product mix.",
+    "Client data, such as new versus returning buyers, spending by top clients, age groups and dependence on tourists.",
+    "Mainland China sales shown separately from Hong Kong and Macau.",
+    "Like-for-like store growth, sales per store and planned openings or closures by brand.",
+    "Why Richemont reportedly looked at De Beers and then stepped back, and how it plans to secure gold and diamond supply."
+  ],
+  "changes": {
+    "since": null,
+    "new_documents": [],
+    "changed_documents": [],
+    "removed_documents": [],
+    "new_headlines": [],
+    "new_headline_count": 0,
+    "news_compared": false
+  }
+}

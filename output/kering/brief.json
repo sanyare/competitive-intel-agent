@@ -1,0 +1,649 @@
+{
+  "slug": "kering",
+  "name": "Kering",
+  "group": "Kering",
+  "generated_at": "2026-12-17T07:12:08+00:00",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.2184324,
+  "seconds": 59.3,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 7502,
+    "cache_read_input_tokens": 1682,
+    "cache_creation_input_tokens": 8506
+  },
+  "budget": 60000,
+  "documents": [
+    {
+      "id": "d1",
+      "title": "Q3 2026 revenue press release",
+      "url": "https://www.kering.com/api/download-file/?path=20261022_Kering_Q3_26_Press_release_12bc3645e3.pdf",
+      "date": "2026-10-22",
+      "scope": "group",
+      "sha256": "00e34731ce6c9f6800c37823f0ebf0c41c54b91a68fe689cbca5c551fb90592c",
+      "note": null,
+      "page_count": 7,
+      "read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "skipped": [],
+      "empty": []
+    }
+  ],
+  "news": [
+    {
+      "id": "n2",
+      "title": "More than a year in, Kering's de Meo struggles to gain traction with Gucci",
+      "outlet": "Reuters",
+      "date": "2026-12-11",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONTdEbkYzeFZjUlk2R1BlNFF6RjRfTGJuRzRiOGpoNC13LS1CNE9haXpXY1dWLWxTMHRUQ1o1YWw0UC1zcndRdFNGeTZ1VmxhWTRfdml6MnpaYUtWU0JlZFdWdXZnUWNfdlpyYVNFMDltMDIzalhhdHY2NVJJUF9PM2NyemVYZzFiVnhoWnFCbEkyOC1LTTRlS2NQZ0kwZFZoRklzZmkwYzFPMFdnUWhzSFh6RlpZaS13NF9ObDJJUmtiUW8?oc=5"
+    },
+    {
+      "id": "n3",
+      "title": "Kering looks beyond Gucci and Balenciaga, invests in Willy Chavarria",
+      "outlet": "The Times of India",
+      "date": "2026-12-08",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSlFPV3dvN1EyY3k1a3FmcVVGa3NtbEtMZ0NlOTJWdzV4XzcyaHVvU2x2U0FwaUtNVGE5UFhyTmIwU254QS15UUNNUG14Z2VZTDVnYjV2eGExMW90aHZ6T2x6NlItZGl6bk5TRXdoNkt4bVh3LUx1TUxmSkxsN2stY3YwZEVXNzBUbDNLZEdRY3BHWnlXR2hMVXJTX09lWnlJS09lb0ZhUE9sMkN0dEp3UHJuMHBNZHpmdEhiUXZ6ZEdWS3ZOOG5JTU9JS3hJOGs3Z3g1Q2kyNXl5Y3lPOHZyYXJUaExuUE5FTmlUVUtVY0F0aGNZQlHSAfsBQVVfeXFMT25yZ2VTeXZyQ2U2VzVQbXc3QngwaTZGUjlzUkdPV0o1LTloS0hkODFPOGFqMnQzeFVzZnFhNGh6YW9sT1ZUUUk1X3lNSXNLVUM1dFJVWDIwMWgzMXYwcms1NThhQTc2X2xtNW9lRnF3VHVocVdNUnAtWlEwSUZvckxsU2oxcjZZRmJMMmlJTUFwaHV4ZFQwdWhVMFZSXzlZcUIySFRvSEVBeE1fei1fZ0V4VDZIMTZ3OXMyLWdTUzRoV0ZrX3BMRmhlUWpSZVlfRHdQMUpnLXFobGtIdTQ2Z0RKdzRXdmlwLVRqZWhCY2hCWkYtbFROZm12YTg?oc=5"
+    },
+    {
+      "id": "n5",
+      "title": "Gucci-Parent Kering Aims to Double Jewelry Revenue by 2030",
+      "outlet": "WSJ",
+      "date": "2026-12-02",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVW9jX01vOEhWZDBPQ21NZXZtWGV4YzhiZTZYQW92TzY4cmNoLWdyd21qS1lhWGZneHhTOU9HR3RPX2otdm10dk01UC1iZ0lyTHFDRDRneFE4eDJXVkllenBTc28tNTNDaHRVd3U4T09mMGNyU0ZsX0x1UHdYdjljaXl5TDM4elgwemt3RVFzRVlzdXJY?oc=5"
+    },
+    {
+      "id": "n6",
+      "title": "Kering Bets on Jewelry to Offset Luxury Slump: Doubling Business by 2030, Targeting Double-Digit Margins",
+      "outlet": "BigGo Finance",
+      "date": "2026-12-02",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yYldIRXdicHRrNC01R0hvZXZCV1RfekpldWpkSFRsbUl1Q3RxekhTZ2ZvcG44S1hvYkwxbFhiaHJEQ0xmaDRZaGNsQUg0TGFkbE1HTnM2ejRJOVdJd2lvVkpsX2NJRXRfXy1wTzFlUW5NaXpPZlE?oc=5"
+    },
+    {
+      "id": "n9",
+      "title": "Why discounts, store closures may not be enough to repair Gucci’s China slump",
+      "outlet": "South China Morning Post",
+      "date": "2026-11-23",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRElfSTJWVktQRnZwUXp6M0NxSWx1VEVHb05hYUpCU1kwdHpMTlhzTHhVNE1WRWFQRWNmNVNIdzI0bk03MldKSGtZZ0xZWWcyOHdSZXh4UEdQUTZNeFB2S1JvV0JvdmxqMC1oSXdqeVV3am1pcjZjQS1VU2V2cjR5LUp6ZWkzVUFCbDZqdzBQLTk0TWJfcExMYi1SZ0lkME9GOGxBV3FnbmNWQ2FKUkJnVGFzY043bVhyZUR0TGMzSEZSUWswSTU3OXQtR0pCZ2RwWThCbkRoTi1TUdIB2gFBVV95cUxNNnNySElhbWxTMVJQdDByMEdha2RuOVpLV2tISFpnYTBGVWhLWHdXNXczYkFhamhBQmtuX0VSbnB1NGwyZ1hpdU9FMEFqY1RTSlpwclBKZkhEUHk0VTBWeVNpZkcwR2pxMlJrdDBEUGRvZHN2TTNydEc0LXZUVFE0UExENDJqLTNGcms3U3BzNzZIRjFyS1Vkcy14OW14UHBVVkhyVDM0OEhTcDY4ZDBrNWZqeHh6MC1oMzZLTG1Gc3pQR1gtREdicTdmSENjQ0FYcHVPMi14aEZRdw?oc=5"
+    },
+    {
+      "id": "n10",
+      "title": "After price cuts at Gucci, Kering appoints a group director of pricing",
+      "outlet": "Luxus Plus",
+      "date": "2026-11-19",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbFM2QklzbUM4emNPdWVyVmN6UE9uUjRrWTcwcndMYWk4dExUSTV6MGNIYXoxcF9vb2ZqYXNxUkg3NlE3Rm1Hek1OOWRGd2dCMEJidmttcmc2VU5hY3M1LS1yUUFnaU94cUU0VFduUVRSQ25fN2RvalB0d2YyUnV5MnREcTlERDk5OUl0ZDBnbU5fM2N4QUpuci1HRTA?oc=5"
+    },
+    {
+      "id": "n11",
+      "title": "Gucci Discount Strategy Puts Pressure On Luxury Rivals. Louis Vuitton Isn’t Following",
+      "outlet": "Forbes",
+      "date": "2026-11-17",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY2pQRjNySGJ1dFRBNUx5dE00WUlUTExqVmVMNEFCR3BTdXlVOTMtZDhyWV9LSlowdXZlTVVwdlQ5TVBqRTRhelNkcXZRQmcyaTE4T0liekVBTmFHajMtVXJXYU1Rdk1WdmQxV3JIZ3prTTU0MktURldsUjY2aHQxazBxMXBzZkdSMG5fLVppek1XcVUzNU1RVFpicWJ5OGp6dEl0OWM3NzBlRFFscTdBajk2WU51SVhKbkxuYVo2Q2E0OXRSdnZvOFNMX0JCdmc?oc=5"
+    },
+    {
+      "id": "n14",
+      "title": "Gucci to Stage Cruise Show in Shanghai",
+      "outlet": "The Business of Fashion",
+      "date": "2026-11-16",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSGhRVEpfTFJhcEpoNEprTzBkVkptMmNCTi11VHRhR0sxbThxeHNiZ0xHd2NhZkVyVFlSM1VSMjdkamZqMzhmNjVSd0hPVUlhRlNZamNCamlLaDJ5dmF4SDRMX1ZsNEh4WjZ0OWVxRElBS1JUVlRjM0Nnb0hOdFI3RzUtNXpCUQ?oc=5"
+    },
+    {
+      "id": "n18",
+      "title": "GUCCI Parent Company Kering Targets Chinese Gold Brand Laopu Gold for Strategic Business Expansion",
+      "outlet": "36Kr",
+      "date": "2026-11-08",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnOHpnWDNobjg5RHJ4cHAwV3hrdTFUUG5mZ3Y5NkE4NjVZa2Q5QUZNTk9pNU9meWE2NVl4NW5qWEV3UC1pWE5RUV9leUx0MWpvY0lr?oc=5"
+    }
+  ],
+  "news_read": 25,
+  "news_error": null,
+  "facts": [
+    {
+      "id": "f1",
+      "source": "d1",
+      "page": 2,
+      "claim": "Group revenue was €3,345 million against €3,331 million a year earlier, +0% as reported and down 1% on a comparable basis.",
+      "quote": "KERING   3,345 3,331 +0% -1%",
+      "period": "third quarter of 2026",
+      "topic": "revenue",
+      "kind": "document"
+    },
+    {
+      "id": "f3",
+      "source": "d1",
+      "page": 2,
+      "claim": "Gucci revenue fell to €1,291 million from €1,343 million, down 4% as reported and down 6% on a comparable basis.",
+      "quote": "of which Gucci  1,291 1,343 -4% -6%",
+      "period": "third quarter of 2026",
+      "topic": "revenue",
+      "kind": "document"
+    },
+    {
+      "id": "f5",
+      "source": "d1",
+      "page": 3,
+      "claim": "Gucci's sales from its directly operated retail network fell by 9% on a comparable basis.",
+      "quote": "declined by  9% on a comparable basis.",
+      "period": "third quarter of 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f6",
+      "source": "d1",
+      "page": 3,
+      "claim": "Gucci's Wholesale and Other revenues rose 35% on a comparable basis.",
+      "quote": "Wholesale and Other revenues were up 35% on a comparable basis in the third quarter.",
+      "period": "third quarter of 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f7",
+      "source": "d1",
+      "page": 3,
+      "claim": "Gucci wholesale was €120 million, or 9% of quarterly sales, and rose 45% on a comparable basis, helped by a low comparison base and order-book effects.",
+      "quote": "amounted to €120 million, or 9% of the quarterly sales, was up 45% on a comparable basis,  reflecting a low comparison base and order-book effects as new collections came through.",
+      "period": "third quarter of 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f8",
+      "source": "d1",
+      "page": 3,
+      "claim": "At Gucci, traffic was the main constraint, while conversion, average price and average ticket improved further.",
+      "quote": "While traffic remained the main constraint, conversion, average price and average ticket improved further",
+      "period": "third quarter of 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f9",
+      "source": "d1",
+      "page": 3,
+      "claim": "Lower traffic hurt Gucci's performance in Asia Pacific, particularly Mainland China, and in Japan.",
+      "quote": "weighed on performance in Asia Pacific, particularly in Mainland China, and in Japan.",
+      "period": "third quarter of 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f10",
+      "source": "d1",
+      "page": 2,
+      "claim": "Excluding Gucci, retail sales in Kering Fashion & Leather Goods rose by 2%, driven by Saint Laurent, Bottega Veneta and Brioni.",
+      "quote": "Excluding Gucci, retail sales increased by 2%, driven by continued growth at Saint Laurent , Bottega Veneta  and Brioni",
+      "period": "third quarter of 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f11",
+      "source": "d1",
+      "page": 2,
+      "claim": "Saint Laurent's growth was driven notably by sustained momentum in North America and Western Europe.",
+      "quote": "growth was notably driven by sustained momentum in North America and Western Europe",
+      "period": "third quarter of 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f12",
+      "source": "d1",
+      "page": 2,
+      "claim": "Bottega Veneta again outperformed across key markets, supported by sustained brand desirability.",
+      "quote": "again outperformed across key markets , supported by sustained brand desirability",
+      "period": "third quarter of 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f13",
+      "source": "d1",
+      "page": 2,
+      "claim": "Balenciaga held up in leather goods, but its ready-to-wear and shoes were still challenged.",
+      "quote": "remained resilient in leather goods, while its ready-to-wear and shoes categories were still challenged.",
+      "period": "third quarter of 2026",
+      "topic": "products",
+      "kind": "document"
+    },
+    {
+      "id": "f14",
+      "source": "d1",
+      "page": 2,
+      "claim": "Kering Jewelry revenue rose to €239 million from €214 million, up 12% as reported and up 11% on a comparable basis.",
+      "quote": "Kering Jewelry  239 214 +12% +11%",
+      "period": "third quarter of 2026",
+      "topic": "revenue",
+      "kind": "document"
+    },
+    {
+      "id": "f15",
+      "source": "d1",
+      "page": 3,
+      "claim": "Kering Jewelry's directly operated retail sales rose by 18% on both a reported and a comparable basis.",
+      "quote": "Sales in the directly operated retail network increased by 18% on both a reported and a comparable basis",
+      "period": "third quarter of 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f16",
+      "source": "d1",
+      "page": 2,
+      "claim": "Kering Eyewear revenue rose to €373 million from €352 million, up 6% as reported and up 4% on a comparable basis.",
+      "quote": "Kering Eyewear  373 352 +6% +4%",
+      "period": "third quarter of 2026",
+      "topic": "revenue",
+      "kind": "document"
+    },
+    {
+      "id": "f17",
+      "source": "d1",
+      "page": 2,
+      "claim": "The group's year-to-date store changes included 128 closures and 23 openings, exceeding its full-year objective of 100 net closures.",
+      "quote": "including 128 closures and 23 openings, thereby exceeding  its full-year objective of 100 net closures ahead of schedule.",
+      "period": "first nine months of 2026",
+      "topic": "stores",
+      "kind": "document"
+    },
+    {
+      "id": "f18",
+      "source": "d1",
+      "page": 2,
+      "claim": "The group now plans at least 125 net store closures for the full year 2026.",
+      "quote": "The Group now plans at least 125 net closures for the full year 2026.",
+      "period": "full year 2026",
+      "topic": "stores",
+      "kind": "document"
+    },
+    {
+      "id": "f19",
+      "source": "d1",
+      "page": 4,
+      "claim": "The group confirms its objective of improving its recurring operating margin in 2026, supported by efficiency measures.",
+      "quote": "its objective of improving its recurring operating margin in 2026, supported by the efficiency measures",
+      "period": "2026",
+      "topic": "outlook",
+      "kind": "document"
+    },
+    {
+      "id": "f20",
+      "source": "d1",
+      "page": 1,
+      "claim": "The group's CEO says the recovery of Gucci is its defining priority.",
+      "quote": "The recovery of Gucci remains our defining priority.",
+      "period": "third quarter of 2026",
+      "topic": "leadership",
+      "kind": "document"
+    },
+    {
+      "id": "f21",
+      "source": "d1",
+      "page": 3,
+      "claim": "Handbags led Gucci's product work, while ready-to-wear and shoes remain key areas of focus.",
+      "quote": "supported by a richer offering, while ready-to-wear and shoes remain key areas of focus.",
+      "period": "third quarter of 2026",
+      "topic": "products",
+      "kind": "document"
+    },
+    {
+      "id": "f22",
+      "source": "d1",
+      "page": 5,
+      "claim": "Gucci and L'Oréal signed a 50-year exclusive beauty license, expected to take effect in mid-2027, subject to conditions.",
+      "quote": "entered into a 50-year exclusive beauty license agreement, expected to become effective in mid -2027, subject to customary regulatory approvals",
+      "period": "July 7, 2026",
+      "topic": "beauty",
+      "kind": "document"
+    },
+    {
+      "id": "f23",
+      "source": "d1",
+      "page": 5,
+      "claim": "Saint Laurent announced the departure of its creative director, Anthony Vaccarello.",
+      "quote": "Saint Laurent announced the departure of its creative director, Anthony Vaccarello",
+      "period": "October 9, 2026",
+      "topic": "leadership",
+      "kind": "document"
+    },
+    {
+      "id": "f24",
+      "source": "d1",
+      "page": 5,
+      "claim": "Alexander McQueen announced the departure of its creative director, Seán McGirr.",
+      "quote": "Alexander McQueen announced the departure of its creative director, Seán McGirr.",
+      "period": "October 16, 2026",
+      "topic": "leadership",
+      "kind": "document"
+    },
+    {
+      "id": "f25",
+      "source": "d1",
+      "page": 5,
+      "claim": "Romain Spitzer was appointed Chief Executive Officer of Bottega Veneta.",
+      "quote": "Romain Spitzer was appointed Chief Executive Officer of Bottega Veneta",
+      "period": "July 15, 2026",
+      "topic": "leadership",
+      "kind": "document"
+    },
+    {
+      "id": "f26",
+      "source": "n2",
+      "page": 0,
+      "claim": "Reuters reports that Kering's de Meo is struggling to gain traction with Gucci more than a year in.",
+      "quote": "More than a year in, Kering's de Meo struggles to gain traction with Gucci",
+      "period": "",
+      "topic": "leadership",
+      "kind": "headline"
+    },
+    {
+      "id": "f27",
+      "source": "n5",
+      "page": 0,
+      "claim": "The WSJ reports that Kering aims to double its jewelry revenue by 2030.",
+      "quote": "Gucci-Parent Kering Aims to Double Jewelry Revenue by 2030",
+      "period": "",
+      "topic": "outlook",
+      "kind": "headline"
+    },
+    {
+      "id": "f28",
+      "source": "n6",
+      "page": 0,
+      "claim": "BigGo Finance reports that Kering is targeting double-digit margins in jewelry and a doubling of the business by 2030.",
+      "quote": "Doubling Business by 2030, Targeting Double-Digit Margins",
+      "period": "",
+      "topic": "profitability",
+      "kind": "headline"
+    },
+    {
+      "id": "f29",
+      "source": "n10",
+      "page": 0,
+      "claim": "Luxus Plus reports that Kering appointed a group director of pricing after price cuts at Gucci.",
+      "quote": "After price cuts at Gucci, Kering appoints a group director of pricing",
+      "period": "",
+      "topic": "pricing",
+      "kind": "headline"
+    },
+    {
+      "id": "f30",
+      "source": "n11",
+      "page": 0,
+      "claim": "Forbes reports that Gucci's discount strategy is putting pressure on luxury rivals.",
+      "quote": "Gucci Discount Strategy Puts Pressure On Luxury Rivals.",
+      "period": "",
+      "topic": "pricing",
+      "kind": "headline"
+    },
+    {
+      "id": "f31",
+      "source": "n9",
+      "page": 0,
+      "claim": "The South China Morning Post reports that discounts and store closures may not be enough to repair Gucci's China slump.",
+      "quote": "store closures may not be enough to repair Gucci",
+      "period": "",
+      "topic": "risk",
+      "kind": "headline"
+    },
+    {
+      "id": "f32",
+      "source": "n14",
+      "page": 0,
+      "claim": "The Business of Fashion reports that Gucci will stage its Cruise show in Shanghai.",
+      "quote": "Gucci to Stage Cruise Show in Shanghai",
+      "period": "",
+      "topic": "regions",
+      "kind": "headline"
+    },
+    {
+      "id": "f34",
+      "source": "n3",
+      "page": 0,
+      "claim": "The Times of India reports that Kering is investing in Willy Chavarria.",
+      "quote": "Kering looks beyond Gucci and Balenciaga, invests in Willy Chavarria",
+      "period": "",
+      "topic": "investment",
+      "kind": "headline"
+    }
+  ],
+  "removed": [
+    {
+      "id": "f2",
+      "source": "d1",
+      "page": 7,
+      "claim": "Group nine-month revenue was €10,565 million against €10,770 million a year earlier, down 2% as reported and +0% on a comparable basis.",
+      "quote": "KERING  3,345 3,331 +0% -1% 10,565 10,770 -2% +0%",
+      "period": "first nine months of 2026",
+      "topic": "revenue",
+      "reason": "number nine is not in the quote"
+    },
+    {
+      "id": "f4",
+      "source": "d1",
+      "page": 7,
+      "claim": "Gucci nine-month revenue fell to €4,048 million from €4,370 million, down 7% as reported and down 5% on a comparable basis.",
+      "quote": "of which Gucci  1,291 1,343 -4% -6% 4,048 4,370 -7% -5%",
+      "period": "first nine months of 2026",
+      "topic": "revenue",
+      "reason": "number nine is not in the quote"
+    },
+    {
+      "id": "f33",
+      "source": "n18",
+      "page": 0,
+      "claim": "36Kr reports that Kering is targeting the Chinese gold brand Laopu Gold for strategic business expansion.",
+      "quote": "Kering Targets Chinese Gold Brand Laopu Gold for Strategic Business Expansion",
+      "period": "",
+      "topic": "investment",
+      "reason": "number 36 is not in the quote"
+    }
+  ],
+  "judgments": [
+    {
+      "section": "goals",
+      "text": "Kering's main goal is to make Gucci desirable again, because the brand is still the largest part of the group and is still shrinking. Success elsewhere helps but does not yet offset it.",
+      "fact_ids": [
+        "f1",
+        "f3",
+        "f20"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "goals",
+      "text": "It appears willing to give up some sales to protect profit: it is closing stores faster than planned and still promises a better margin while revenue is flat.",
+      "fact_ids": [
+        "f17",
+        "f18",
+        "f19"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "assumptions",
+      "text": "Management seems to believe that better products and sharper pricing will bring shoppers back. The blind spot is that shoppers who do visit are buying more, yet traffic is still weak, so the problem may be brand appeal rather than what is in the store.",
+      "fact_ids": [
+        "f5",
+        "f8",
+        "f21"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "assumptions",
+      "text": "It seems to assume that Gucci can lower prices without harming its luxury status. That is unproven, and press doubts about the China repair suggest price alone may not be enough.",
+      "fact_ids": [
+        "f29",
+        "f30",
+        "f31"
+      ],
+      "headline_only": true
+    },
+    {
+      "section": "strategy",
+      "text": "Kering is running a repair job at Gucci while leaning on Saint Laurent, Bottega Veneta, jewelry and eyewear for growth. The results support the claim that the portfolio is broadening, though growth in fashion outside Gucci is modest.",
+      "fact_ids": [
+        "f10",
+        "f14",
+        "f16",
+        "f20"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "strategy",
+      "text": "It is shrinking its store network and leaving Gucci beauty to L'Oréal under a long license. This suggests it wants to focus money and attention on its core houses.",
+      "fact_ids": [
+        "f17",
+        "f18",
+        "f22"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "Jewelry is a real strength: its own stores are growing faster than the division as a whole, which points to genuine customer demand. It is still small next to Gucci, so it cannot carry the group soon.",
+      "fact_ids": [
+        "f3",
+        "f14",
+        "f15"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "Its weakest skill at present is drawing shoppers into Gucci stores, especially in China and Japan. Flat group sales suggest it can sustain a long repair effort, but the sources give no cash or debt figures to confirm that.",
+      "fact_ids": [
+        "f1",
+        "f5",
+        "f9"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "Expect a visible push in China, with the reported Shanghai show as a centrepiece, because that is where Gucci's traffic problem is most pronounced. More store pruning will probably run alongside it.",
+      "fact_ids": [
+        "f9",
+        "f18",
+        "f32"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "Kering will probably put more money into jewelry, through its own houses and possibly through partnerships or stakes. The Laopu Gold report fits this pattern, but it is only a headline and should be treated as unconfirmed.",
+      "fact_ids": [
+        "f14",
+        "f27",
+        "f28"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "Pricing is likely to become more centrally managed across the houses, so price changes could spread beyond Gucci. The reported hire of a group pricing director points that way.",
+      "fact_ids": [
+        "f29"
+      ],
+      "headline_only": true
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "Saint Laurent has lost its creative director while it is one of the group's growth engines, and Bottega Veneta has a new chief executive. A stumble at either would weaken the support Kering relies on while Gucci recovers.",
+      "fact_ids": [
+        "f10",
+        "f11",
+        "f12",
+        "f23",
+        "f25"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "Gucci's wholesale jump flatters its results, since it came from a low base and order timing while its own stores fell. If those orders do not sell through, the underlying weakness will be more exposed.",
+      "fact_ids": [
+        "f5",
+        "f6",
+        "f7"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "Ready-to-wear and shoes are soft spots, still challenged at Balenciaga and still being worked on at Gucci. A rival with strong offers in these categories could win customers while the repairs continue.",
+      "fact_ids": [
+        "f13",
+        "f21"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "Court Saint Laurent's top clients and key staff in North America and Western Europe now, before its new creative leadership settles in. Start with personal outreach and early access to new collections.",
+      "fact_ids": [
+        "f11",
+        "f23"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "Do not match Gucci's price cuts across the board. Hold prices on signature items, strengthen quality and entry-level choice, and track whether lower prices actually lift Gucci's store traffic.",
+      "fact_ids": [
+        "f8",
+        "f29",
+        "f30"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "In China, review the locations Kering gives up and target lapsed Gucci clients ahead of the Shanghai show. First check where the closures are, because the sources do not say.",
+      "fact_ids": [
+        "f9",
+        "f17",
+        "f31",
+        "f32"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "If you compete in jewelry, defend it early by securing store sites, craftspeople and iconic lines. Kering has both momentum and a reported ambition to double the business by 2030.",
+      "fact_ids": [
+        "f15",
+        "f27"
+      ],
+      "headline_only": false
+    }
+  ],
+  "removed_judgments": [],
+  "gaps": [
+    "Profit, margin, cash flow and debt, which are needed to judge how long Kering can fund the Gucci repair.",
+    "Revenue for each house other than Gucci, including Saint Laurent, Bottega Veneta and Balenciaga.",
+    "Gucci sales and growth by region, especially the size of the decline in Mainland China.",
+    "Which Gucci products had price cuts, how deep the cuts were, and how shoppers responded.",
+    "Where the store closures took place and which houses they affected.",
+    "Who will take over creative leadership at Saint Laurent and Alexander McQueen, and when."
+  ],
+  "changes": {
+    "since": null,
+    "new_documents": [],
+    "changed_documents": [],
+    "removed_documents": [],
+    "new_headlines": [],
+    "new_headline_count": 0,
+    "news_compared": false
+  }
+}

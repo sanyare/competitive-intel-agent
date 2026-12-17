@@ -1,0 +1,171 @@
+[
+  {
+    "id": "lvmh-01",
+    "fact": "Nine-month revenue was €57.1bn",
+    "must_match": [
+      [
+        "57.1",
+        "57 148",
+        "57,148"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue presentation",
+      "page": 4
+    }
+  },
+  {
+    "id": "lvmh-02",
+    "fact": "Q3 organic revenue growth was 1%",
+    "must_match": [
+      "1%",
+      [
+        "Q3",
+        "third quarter"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue presentation",
+      "page": 3
+    },
+    "must_not_match": [
+      "Perfumes",
+      "Cosmetics",
+      "Fashion",
+      "Watches",
+      "Wines",
+      "Selective",
+      "Sephora",
+      "Asia",
+      "Europe",
+      "Japan",
+      "United States",
+      "US"
+    ]
+  },
+  {
+    "id": "lvmh-03",
+    "fact": "Fashion & Leather Goods fell 5% organically in Q3",
+    "must_match": [
+      "Fashion",
+      "5%",
+      [
+        "Q3",
+        "third quarter"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue presentation",
+      "page": 27
+    }
+  },
+  {
+    "id": "lvmh-04",
+    "fact": "Fashion & Leather Goods nine-month revenue was €26,391m, down 2% organic",
+    "must_match": [
+      "Fashion",
+      [
+        "26 391",
+        "26,391",
+        "26.4",
+        "2%"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue presentation",
+      "page": 12
+    }
+  },
+  {
+    "id": "lvmh-05",
+    "fact": "Watches & Jewelry grew 8% organically over nine months",
+    "must_match": [
+      "Watches",
+      "8%"
+    ],
+    "source": {
+      "document": "Q3 2026 revenue presentation",
+      "page": 18
+    }
+  },
+  {
+    "id": "lvmh-06",
+    "fact": "Selective Retailing grew 6% organically over nine months",
+    "must_match": [
+      [
+        "Selective",
+        "Sephora"
+      ],
+      "6%"
+    ],
+    "source": {
+      "document": "Q3 2026 revenue presentation",
+      "page": 21
+    }
+  },
+  {
+    "id": "lvmh-07",
+    "fact": "Wines & Spirits grew 5% organically over nine months",
+    "must_match": [
+      "Wines",
+      "5%"
+    ],
+    "source": {
+      "document": "Q3 2026 revenue presentation",
+      "page": 9
+    }
+  },
+  {
+    "id": "lvmh-08",
+    "fact": "Asia excluding Japan fell 5% organically in Q3",
+    "must_match": [
+      "Asia",
+      "5%",
+      [
+        "Q3",
+        "third quarter"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue presentation",
+      "page": 26
+    }
+  },
+  {
+    "id": "lvmh-09",
+    "fact": "US was 25% of nine-month revenue",
+    "must_match": [
+      [
+        "United States",
+        "US",
+        "U.S."
+      ],
+      "25%"
+    ],
+    "source": {
+      "document": "Q3 2026 revenue presentation",
+      "page": 5
+    }
+  },
+  {
+    "id": "lvmh-10",
+    "fact": "DFS sold assets",
+    "must_match": [
+      "DFS",
+      [
+        "sale",
+        "sold",
+        "sell",
+        "selling",
+        "disposal",
+        "disposed",
+        "divestment",
+        "divested"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue presentation",
+      "page": 22
+    }
+  }
+]

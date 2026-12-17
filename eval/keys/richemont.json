@@ -1,0 +1,149 @@
+[
+  {
+    "id": "richemont-01",
+    "fact": "Half-year sales were €12.3bn, up 17% at constant rates",
+    "must_match": [
+      [
+        "12.3",
+        "12 282",
+        "12,282"
+      ],
+      [
+        "17%",
+        "16%"
+      ]
+    ],
+    "source": {
+      "document": "FY27 interim results announcement",
+      "page": 1
+    }
+  },
+  {
+    "id": "richemont-02",
+    "fact": "Operating profit was €3.1bn, up 33%",
+    "must_match": [
+      [
+        "3.1",
+        "3 129",
+        "3,129"
+      ],
+      [
+        "33%",
+        "38%"
+      ]
+    ],
+    "source": {
+      "document": "FY27 interim results announcement",
+      "page": 1
+    }
+  },
+  {
+    "id": "richemont-03",
+    "fact": "Operating margin was 25.5%",
+    "must_match": [
+      "25.5%"
+    ],
+    "source": {
+      "document": "FY27 interim results announcement",
+      "page": 1
+    }
+  },
+  {
+    "id": "richemont-04",
+    "fact": "The margin includes €229m of one-time tariff items; 23.6% without them",
+    "must_match": [
+      [
+        "229",
+        "23.6%"
+      ]
+    ],
+    "source": {
+      "document": "FY27 interim results announcement",
+      "page": 1
+    }
+  },
+  {
+    "id": "richemont-05",
+    "fact": "Jewellery Maisons sales grew 19% at constant rates",
+    "must_match": [
+      [
+        "Jewellery",
+        "Jewelry"
+      ],
+      [
+        "19%",
+        "18%"
+      ]
+    ],
+    "source": {
+      "document": "FY27 interim results announcement",
+      "page": 1
+    }
+  },
+  {
+    "id": "richemont-06",
+    "fact": "Specialist Watchmakers sales grew 10% at constant rates",
+    "must_match": [
+      "Watchmakers",
+      [
+        "10%",
+        "9%"
+      ]
+    ],
+    "source": {
+      "document": "FY27 interim results announcement",
+      "page": 1
+    }
+  },
+  {
+    "id": "richemont-07",
+    "fact": "Direct-to-client sales were 78% of the total",
+    "must_match": [
+      "78%"
+    ],
+    "source": {
+      "document": "FY27 interim results announcement",
+      "page": 2
+    }
+  },
+  {
+    "id": "richemont-08",
+    "fact": "Net cash was €7.7bn",
+    "must_match": [
+      [
+        "7.7",
+        "7 729",
+        "7,729"
+      ],
+      "cash"
+    ],
+    "source": {
+      "document": "FY27 interim results announcement",
+      "page": 1
+    }
+  },
+  {
+    "id": "richemont-09",
+    "fact": "Americas sales rose 23%",
+    "must_match": [
+      "Americas",
+      "23%"
+    ],
+    "source": {
+      "document": "FY27 interim results announcement",
+      "page": 4
+    }
+  },
+  {
+    "id": "richemont-10",
+    "fact": "Middle East & Africa sales fell 2%",
+    "must_match": [
+      "Middle East",
+      "2%"
+    ],
+    "source": {
+      "document": "FY27 interim results announcement",
+      "page": 4
+    }
+  }
+]

@@ -1,0 +1,707 @@
+{
+  "slug": "estee-lauder",
+  "name": "Estée Lauder",
+  "group": "The Estée Lauder Companies",
+  "generated_at": "2026-12-17T07:15:12+00:00",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.8533044,
+  "seconds": 70.6,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 9090,
+    "cache_read_input_tokens": 1682,
+    "cache_creation_input_tokens": 83895
+  },
+  "budget": 60000,
+  "documents": [
+    {
+      "id": "d1",
+      "title": "Form 10-Q, quarter to 30 September 2026",
+      "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/investors/investor-resources/toolkit/10-q-02112026.pdf",
+      "date": "2026-11-02",
+      "scope": "group",
+      "sha256": "c6dc1180ca125c89b73bdb351a515aca9b213970b90263f342d9d11740db0c15",
+      "note": null,
+      "page_count": 98,
+      "read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        61,
+        63,
+        65,
+        67,
+        69,
+        71,
+        73,
+        76,
+        78,
+        80,
+        82,
+        84,
+        86,
+        88,
+        90,
+        93,
+        95,
+        96,
+        97,
+        98
+      ],
+      "skipped": [],
+      "empty": [
+        59,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        75,
+        77,
+        79,
+        81,
+        83,
+        85,
+        87,
+        89,
+        91,
+        92,
+        94
+      ]
+    }
+  ],
+  "news": [
+    {
+      "id": "n1",
+      "title": "Estée Lauder Circles La Rosée As French Pharmacy Beauty Brands Become Hot Dealmaking Targets",
+      "outlet": "Beauty Independent",
+      "date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTC13alNPbFhkZFY4TTRCZ0paNG9WWU5KWmZ3MmJTYm5zemRPV2pDLUo4N3hha1hfZFh4bE1URXFUQ2hVX2R5ekNobllTdzhnZlI0aC1CSVNxbHhxUHdsdHloSXkxOU8zY1V0SThIMzh5aHJaMXVsN2ZOcHRLTXlodzkzYnJWX3JBcWMxbi1pNFpXV0NZZnBqVGNIMmg4SGV1Ml90ODZpTkZ2aVN5XzBMRWdoT19Ud0Jy?oc=5"
+    },
+    {
+      "id": "n4",
+      "title": "Estée Lauder Partners With Stanford Medicine to Advance Skin Longevity Science",
+      "outlet": "WWD",
+      "date": "2026-12-15",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0pIOE9KeDZQX1J0bmhhTGJiRDVmSUltVHA0YXV4Yk9MX0VSOUF6WVhDNFBGSWlfcnVWUzN2RjZHOUJ5b0R0S1NFN2piMGgtYWhBWGx5M3YxbW5lWll0aHRUMHgyazl5UXRYY0tFMUx2ZW8tZW8yN01HaFdKdFJDZHlzOFNVbGlaWjAxVmV2S2szUzdRbFJYekM4aWYyZGdYeUFqMndaUUVkc2VuSFdFel9R?oc=5"
+    },
+    {
+      "id": "n14",
+      "title": "Estée Lauder Companies plans voluntary redundancies in France as part of ‘Beauty Reimagined’ turnaround",
+      "outlet": "Cosmetics Business",
+      "date": "2026-11-24",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRjZ6bzhac2NRUUdHUGVaMXdSOWpGTXM1MkVxNU8xN3k2UWg3VHhncUxQSVBhTWdPQ1U4UTFsOVNfM041VUJodHdIOUZ6d0VucVo5Sy1DMzhZamQwNG1XQWxZUlBwR3ZqX2otbUdBZG5ETDBSTldWSl9KVzFRbmdLQks1MjRuRGtFVzNUdzhkUS1SdmRCMEVkcU1rMnQ?oc=5"
+    },
+    {
+      "id": "n20",
+      "title": "Estée Lauder Companies and Duty Free Americas unveil beauty destination at Miami International Airport",
+      "outlet": "Cosmetics Business",
+      "date": "2026-11-16",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY2FQNGhGU1RZV1VIUmYzNHVMTGQ1RWNtcTI4endYa0J0YWdSNmVhR2Zab3pYbS1yallyQy1waUtmTm84dXRDNGY5TFlzOTNUU0ZOcmtCeEFFTWxkUTdsQnlUQmMwOVd0S09aUENYUGVnUnhTSXNnWjh6X3VGTjdYX0p2dVNlbElBX1FvUlZ1aENrSzREOTNKWHFuQjhJbi1IRkwtcQ?oc=5"
+    }
+  ],
+  "news_read": 25,
+  "news_error": null,
+  "facts": [
+    {
+      "id": "f1",
+      "source": "d1",
+      "page": 39,
+      "claim": "The group's reported net sales increased 7%, driven by a 7% increase from volume and a 1% benefit from currency translation.",
+      "quote": "Reported net sales increased 7% for the three months ended September 30, 2026, driven by the increase from volume of 7% and the favorable impact from foreign currency translation of 1%.",
+      "period": "three months ended September 30, 2026",
+      "topic": "growth",
+      "kind": "document"
+    },
+    {
+      "id": "f2",
+      "source": "d1",
+      "page": 45,
+      "claim": "The group's operating income in The Americas increased 31% to $114 million from $87 million.",
+      "quote": "The Americas $ 114 $ 87 $ 27 31 %",
+      "period": "three months ended September 30, 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f3",
+      "source": "d1",
+      "page": 44,
+      "claim": "The group's reported operating margin went up to 11.0% from 4.9%.",
+      "quote": "Operating margin 11.0 % 4.9 %",
+      "period": "three months ended September 30, 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f4",
+      "source": "d1",
+      "page": 44,
+      "claim": "The group's reported operating income went up to $408 million from $169 million.",
+      "quote": "Operating income $ 408 $ 169 $ 239 100+%",
+      "period": "three months ended September 30, 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f5",
+      "source": "d1",
+      "page": 42,
+      "claim": "The group's gross margin increased to 75.7% from 73.4%.",
+      "quote": "Gross margin increased to 75.7% for the three months ended September 30, 2026, as compared with 73.4% in the prior-year period.",
+      "period": "three months ended September 30, 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f7",
+      "source": "d1",
+      "page": 40,
+      "claim": "The group's fragrance net sales increased $140 million, or 19%, led by brands including Le Labo, TOM FORD and Jo Malone London.",
+      "quote": "Reported fragrance net sales increased $140 million, or 19%, for the three months ended September 30, 2026, primarily driven by higher net sales from Le Labo, TOM FORD, Jo Malone London and",
+      "period": "three months ended September 30, 2026",
+      "topic": "beauty",
+      "kind": "document"
+    },
+    {
+      "id": "f8",
+      "source": "d1",
+      "page": 40,
+      "claim": "Fragrance growth came from a 20% increase in volume, partly offset by a 1% decrease from pricing, which includes mix.",
+      "quote": "driven by an increase from volume of 20%, partially offset by a decrease from pricing of 1%, reflecting",
+      "period": "three months ended September 30, 2026",
+      "topic": "pricing",
+      "kind": "document"
+    },
+    {
+      "id": "f9",
+      "source": "d1",
+      "page": 39,
+      "claim": "The group's skin care net sales increased $76 million, or 5%, mainly because of higher sales from La Mer and The Ordinary.",
+      "quote": "Reported skin care net sales increased $76 million, or 5%, for the three months ended September 30, 2026, primarily driven by higher net sales from La Mer and The Ordinary, combined, of",
+      "period": "three months ended September 30, 2026",
+      "topic": "beauty",
+      "kind": "document"
+    },
+    {
+      "id": "f10",
+      "source": "d1",
+      "page": 44,
+      "claim": "The group's skin care operating income went up 40% to $262 million from $187 million.",
+      "quote": "Skin Care $ 262 $ 187 $ 75 40 %",
+      "period": "three months ended September 30, 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f11",
+      "source": "d1",
+      "page": 44,
+      "claim": "The group's makeup category moved to operating income of $3 million from a loss of $15 million.",
+      "quote": "Makeup 3 (15) 18 100+",
+      "period": "three months ended September 30, 2026",
+      "topic": "profitability",
+      "kind": "document"
+    },
+    {
+      "id": "f12",
+      "source": "d1",
+      "page": 40,
+      "claim": "Makeup net sales fell at brands including Estée Lauder, Too Faced and Bobbi Brown Cosmetics, by approximately $20 million combined.",
+      "quote": "Partially offsetting the makeup net sales increase were lower net sales, primarily from Estée Lauder, Too Faced and Bobbi Brown Cosmetics, combined, of approximately $20 million.",
+      "period": "three months ended September 30, 2026",
+      "topic": "beauty",
+      "kind": "document"
+    },
+    {
+      "id": "f13",
+      "source": "d1",
+      "page": 40,
+      "claim": "Aveda net sales decreased because of lower shipments, mainly caused by supply chain logistics problems specific to the brand.",
+      "quote": "The decrease in net sales from Aveda reflected lower shipments primarily due to brand-specific supply chain logistical challenges.",
+      "period": "three months ended September 30, 2026",
+      "topic": "supply",
+      "kind": "document"
+    },
+    {
+      "id": "f14",
+      "source": "d1",
+      "page": 41,
+      "claim": "The group's reported net sales in Mainland China increased 15%, with currency translation contributing 7%.",
+      "quote": "Reported net sales in Mainland China increased 15% for the three months ended September 30, 2026, driven by the favorable impact from foreign currency translation of 7%, an increase from volume",
+      "period": "three months ended September 30, 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f17",
+      "source": "d1",
+      "page": 27,
+      "claim": "The group's latest performance share awards depend on net sales goals for the three fiscal years ending June 30, 2029 and on an operating income margin goal.",
+      "quote": "the amount of which will be settled in stock subject to the achievement of the Company’s net sales goals for the three fiscal years ending June 30, 2029 and operating income margin",
+      "period": "three fiscal years ending June 30, 2029",
+      "topic": "leadership",
+      "kind": "document"
+    },
+    {
+      "id": "f18",
+      "source": "d1",
+      "page": 45,
+      "claim": "The group's operating income in Europe, the United Kingdom and Ireland and Emerging Markets (EUKEM) went up to $44 million from $6 million.",
+      "quote": "EUKEM 44 6 38 100+",
+      "period": "three months ended September 30, 2026",
+      "topic": "regions",
+      "kind": "document"
+    },
+    {
+      "id": "f19",
+      "source": "d1",
+      "page": 41,
+      "claim": "The group's net sales in The Americas increased 5%, with a 7% increase from volume partly offset by a 3% decrease from pricing, which includes mix.",
+      "quote": "Reported net sales in The Americas increased 5% for the three months ended September 30, 2026, driven by an increase from volume of 7%, partially offset by a decrease from pricing of 3%,",
+      "period": "three months ended September 30, 2026",
+      "topic": "pricing",
+      "kind": "document"
+    },
+    {
+      "id": "f20",
+      "source": "d1",
+      "page": 37,
+      "claim": "The group expects tariffs to hurt its fiscal 2027 profitability and cash flows.",
+      "quote": "We anticipate tariffs to have an adverse effect on fiscal 2027 profitability and cash flows",
+      "period": "fiscal 2027",
+      "topic": "risk",
+      "kind": "document"
+    },
+    {
+      "id": "f21",
+      "source": "d1",
+      "page": 41,
+      "claim": "The group links travel retail growth at the Beijing and Shanghai airports to an increase in orders.",
+      "quote": "net sales growth from the Beijing and Shanghai airports, reflecting an increase in",
+      "period": "three months ended September 30, 2026",
+      "topic": "stores",
+      "kind": "document"
+    },
+    {
+      "id": "f22",
+      "source": "d1",
+      "page": 13,
+      "claim": "The group estimates that its restructuring will cut a net total of approximately 10,000 positions globally.",
+      "quote": "Based on the total approved initiatives, the Company estimates a final net reduction of approximately 10,000 positions globally.",
+      "period": "by the end of fiscal 2027",
+      "topic": "investment",
+      "kind": "document"
+    },
+    {
+      "id": "f23",
+      "source": "d1",
+      "page": 13,
+      "claim": "The group estimates total restructuring and other charges of approximately $1,700 million before taxes.",
+      "quote": "Based on the total approved initiatives, the Company estimates total restructuring and other charges of approximately $1,700 million, before taxes,",
+      "period": "by the end of fiscal 2027",
+      "topic": "investment",
+      "kind": "document"
+    },
+    {
+      "id": "f27",
+      "source": "d1",
+      "page": 50,
+      "claim": "The group had cash and cash equivalents of $3,198 million at September 30, 2026.",
+      "quote": "At September 30, 2026, we had cash and cash equivalents of $3,198 million",
+      "period": "September 30, 2026",
+      "topic": "investment",
+      "kind": "document"
+    },
+    {
+      "id": "f28",
+      "source": "d1",
+      "page": 50,
+      "claim": "Moody's rates the group's long-term debt A3 with a negative outlook, while Standard & Poor's has a stable outlook.",
+      "quote": "stable outlook by Standard & Poor’s and A3 with a negative outlook by Moody’s.",
+      "period": "October 26, 2026",
+      "topic": "risk",
+      "kind": "document"
+    },
+    {
+      "id": "f29",
+      "source": "d1",
+      "page": 34,
+      "claim": "The group paid $160 million from cash on hand for the remaining 51% of the owner of Forest Essentials, an India-based beauty brand.",
+      "quote": "The purchase price for the remaining 51% equity interest of $160 million was funded from cash on hand, and is subject to customary post-closing adjustments.",
+      "period": "October 5, 2026",
+      "topic": "investment",
+      "kind": "document"
+    },
+    {
+      "id": "f30",
+      "source": "d1",
+      "page": 26,
+      "claim": "The number of new cosmetic talcum powder cases filed against the group has increased in recent periods.",
+      "quote": "The number of new cases filed against the Company has increased in recent periods",
+      "period": "September 30, 2026",
+      "topic": "risk",
+      "kind": "document"
+    },
+    {
+      "id": "f31",
+      "source": "d1",
+      "page": 8,
+      "claim": "The group's finished goods inventory went up to $1,157 million from $1,017 million at the previous fiscal year end.",
+      "quote": "Finished goods 1,157 1,017",
+      "period": "September 30, 2026",
+      "topic": "supply",
+      "kind": "document"
+    },
+    {
+      "id": "f32",
+      "source": "n14",
+      "page": 0,
+      "claim": "Cosmetics Business reports that Estée Lauder Companies plans voluntary redundancies in France as part of its turnaround.",
+      "quote": "Estée Lauder Companies plans voluntary redundancies in France as part of ‘Beauty Reimagined’ turnaround",
+      "period": "",
+      "topic": "other",
+      "kind": "headline"
+    },
+    {
+      "id": "f33",
+      "source": "n1",
+      "page": 0,
+      "claim": "Beauty Independent reports that Estée Lauder is circling La Rosée as French pharmacy beauty brands become deal targets.",
+      "quote": "Estée Lauder Circles La Rosée As French Pharmacy Beauty Brands Become Hot Dealmaking Targets",
+      "period": "",
+      "topic": "investment",
+      "kind": "headline"
+    },
+    {
+      "id": "f34",
+      "source": "n4",
+      "page": 0,
+      "claim": "WWD reports that Estée Lauder is partnering with Stanford Medicine on skin longevity science.",
+      "quote": "Estée Lauder Partners With Stanford Medicine to Advance Skin Longevity Science",
+      "period": "",
+      "topic": "products",
+      "kind": "headline"
+    },
+    {
+      "id": "f35",
+      "source": "n20",
+      "page": 0,
+      "claim": "Cosmetics Business reports that Estée Lauder Companies and Duty Free Americas have unveiled a beauty destination at Miami International Airport.",
+      "quote": "Estée Lauder Companies and Duty Free Americas unveil beauty destination at Miami International Airport",
+      "period": "",
+      "topic": "stores",
+      "kind": "headline"
+    }
+  ],
+  "removed": [
+    {
+      "id": "f6",
+      "source": "d1",
+      "page": 44,
+      "claim": "The group's fragrance operating income went up 93% to $166 million from $86 million.",
+      "quote": "Fragrance 166 86 80 93",
+      "period": "three months ended September 30, 2026",
+      "topic": "profitability",
+      "reason": "the unit of 93% differs from the quote"
+    },
+    {
+      "id": "f15",
+      "source": "d1",
+      "page": 41,
+      "claim": "The group's Mainland China net sales went up to $614 million from $532 million, a rise of 15% as reported and 9% in constant currency.",
+      "quote": "Mainland China 614 532 82 15 9",
+      "period": "three months ended September 30, 2026",
+      "topic": "regions",
+      "reason": "the unit of 15% differs from the quote"
+    },
+    {
+      "id": "f16",
+      "source": "d1",
+      "page": 45,
+      "claim": "The group's Asia/Pacific operating income, which includes travel retail, went up 73% to $259 million from $150 million.",
+      "quote": "Asia/Pacific 259 150 109 73",
+      "period": "three months ended September 30, 2026",
+      "topic": "regions",
+      "reason": "the unit of 73% differs from the quote"
+    },
+    {
+      "id": "f24",
+      "source": "d1",
+      "page": 43,
+      "claim": "Advertising had an unfavorable effect of 140 basis points on the group's operating expense margin, meaning it took a larger share of sales.",
+      "quote": "Advertising (140)",
+      "period": "three months ended September 30, 2026",
+      "topic": "investment",
+      "reason": "the unit of 140 basis points differs from the quote"
+    },
+    {
+      "id": "f25",
+      "source": "d1",
+      "page": 43,
+      "claim": "Non-consumer-facing costs had a favorable effect of 220 basis points on the group's operating expense margin.",
+      "quote": "Non-consumer-facing operating expenses 220",
+      "period": "three months ended September 30, 2026",
+      "topic": "profitability",
+      "reason": "the unit of 220 basis points differs from the quote"
+    },
+    {
+      "id": "f26",
+      "source": "d1",
+      "page": 51,
+      "claim": "The group's total debt was 64% of total capitalization at September 30, 2026, down from 66% at June 30, 2026.",
+      "quote": "Total debt as a percent of total capitalization was 64% and 66% at September 30, 2026 and June 30, 2026, respectively.",
+      "period": "September 30, 2026",
+      "topic": "risk",
+      "reason": "the direction (up or down) of 66% differs from the quote"
+    }
+  ],
+  "judgments": [
+    {
+      "section": "so_what",
+      "text": "Treat the recovery as real, and do not plan on a weakened rival. Margins are rising while advertising takes a larger share of sales, so expect a better-funded competitor in fragrance and skin care.",
+      "fact_ids": [
+        "f3",
+        "f5",
+        "f10"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "Put challenger money into prestige makeup, especially face products and department store or specialty accounts where Estée Lauder, Too Faced and Bobbi Brown are losing sales. The category earns almost nothing, so a long defence there would be costly for the group.",
+      "fact_ids": [
+        "f11",
+        "f12"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "so_what",
+      "text": "In fragrance, defend with distinctive scents, sampling and store presence rather than discounts. The group is winning on volume through several brands at once, so a price cut would probably hurt a rival's margin more than its growth.",
+      "fact_ids": [
+        "f7",
+        "f8"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "goals",
+      "text": "The main goal appears to be rebuilding margin and sales growth together, not choosing between them. Executive share awards are tied to both, and savings outside consumer-facing areas are helping to pay for more advertising.",
+      "fact_ids": [
+        "f17",
+        "f3"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "goals",
+      "text": "It seems willing to accept lower-priced mix to regain volume, as long as cost savings protect profit. The Americas shows this clearly, with volume up, pricing and mix down, and operating income still higher.",
+      "fact_ids": [
+        "f19",
+        "f2",
+        "f1"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "assumptions",
+      "text": "Management seems to assume that heavier advertising and new products will keep bringing in volume. The blind spot is that a good part of the profit gain comes from cost cuts, which become harder to repeat once the restructuring ends.",
+      "fact_ids": [
+        "f22",
+        "f1"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "assumptions",
+      "text": "It may be reading the Asian rebound as firmer than it is. Airport growth partly reflects retailers ordering more, and a large part of the reported China gain came from currency, so shopper demand could be weaker than the headline growth suggests.",
+      "fact_ids": [
+        "f21",
+        "f14"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "strategy",
+      "text": "It competes as a portfolio, with luxury names such as La Mer, Le Labo and TOM FORD alongside the more accessible The Ordinary. Recent growth has leaned on these brands, while the namesake brand's makeup sales fell.",
+      "fact_ids": [
+        "f7",
+        "f9",
+        "f12"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "strategy",
+      "text": "In practice the strategy is to cut overhead and jobs and move spending towards the consumer. The results so far match what the company says it is doing.",
+      "fact_ids": [
+        "f22",
+        "f32"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "Its greatest strengths are high gross margin and strong luxury fragrance and skin care brands, which give it room to outspend smaller rivals on advertising.",
+      "fact_ids": [
+        "f5",
+        "f10"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "It could sustain a fight for some time because it holds substantial cash and profit is recovering. High debt, remaining restructuring costs and a negative outlook from Moody's make an all-out price war or a very large acquisition less likely.",
+      "fact_ids": [
+        "f27",
+        "f4",
+        "f28",
+        "f23"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "capabilities",
+      "text": "Makeup profitability and supply reliability are weaker points. Makeup barely broke even, and Aveda lost sales because of its own logistics problems.",
+      "fact_ids": [
+        "f11",
+        "f13"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "It will probably keep putting launches and advertising behind fragrance, because that is where volume and profit are growing fastest among its large categories.",
+      "fact_ids": [
+        "f7",
+        "f8"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "Small and mid-sized brand deals look more likely than a transforming one. It has just taken full control of the Forest Essentials owner and is reported to be interested in La Rosée, though that report does not mean a deal will happen.",
+      "fact_ids": [
+        "f29",
+        "f33"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "likely_moves",
+      "text": "It may push skin longevity as a premium, science-led skin care claim, given the reported Stanford Medicine partnership. The timing and any resulting products are unknown.",
+      "fact_ids": [
+        "f34",
+        "f10"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "Profit leans heavily on Asia/Pacific, which includes travel retail and earned far more than The Americas or EUKEM. A fall in travel or a cut in duty-free orders would hit earnings hard, and rivals with stronger local business would be less exposed.",
+      "fact_ids": [
+        "f2",
+        "f18",
+        "f21"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "Job cuts and reported changes in France could distract teams and loosen retailer relationships. That gives rivals an opening to recruit talent and win shelf space in Europe, where the group's profit is still thin.",
+      "fact_ids": [
+        "f22",
+        "f32",
+        "f18"
+      ],
+      "headline_only": false
+    },
+    {
+      "section": "vulnerabilities",
+      "text": "Tariffs and rising talc case filings could absorb money meant for brands. Finished goods stock has also risen, which may simply be holiday preparation but would add pressure if demand disappoints.",
+      "fact_ids": [
+        "f20",
+        "f30",
+        "f31"
+      ],
+      "headline_only": false
+    }
+  ],
+  "removed_judgments": [],
+  "gaps": [
+    "Market share by category and country, so it is unclear whether the group is gaining on rivals or growing with the market.",
+    "Sales and profit for individual brands, including The Ordinary, La Mer, Le Labo and the namesake brand.",
+    "Sales to shoppers compared with shipments to retailers, especially in Asia travel retail and Mainland China.",
+    "Sales and profitability by channel, including online platforms, department stores, specialty retailers and the group's own stores.",
+    "Numerical sales and margin guidance for the full fiscal year, and the expected cost of tariffs.",
+    "The status, price and rationale of any La Rosée deal, and the scale of the reported changes in France."
+  ],
+  "changes": {
+    "since": null,
+    "new_documents": [],
+    "changed_documents": [],
+    "removed_documents": [],
+    "new_headlines": [],
+    "new_headline_count": 0,
+    "news_compared": false
+  }
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "id": "hermes-01",
+    "fact": "Nine-month 2026 revenue was €12.3bn, up 6% at constant rates",
+    "must_match": [
+      [
+        "12.3",
+        "12,260"
+      ],
+      [
+        "6%",
+        "5.5%"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue report",
+      "page": 1
+    }
+  },
+  {
+    "id": "hermes-02",
+    "fact": "Q3 sales were €4.1bn, up 4% at constant rates",
+    "must_match": [
+      [
+        "4.1",
+        "4,096"
+      ],
+      [
+        "4%",
+        "4.3%"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue report",
+      "page": 1
+    }
+  },
+  {
+    "id": "hermes-03",
+    "fact": "Americas grew 13% at constant rates over nine months",
+    "must_match": [
+      "Americas",
+      [
+        "13%",
+        "13.1%"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue report",
+      "page": 2
+    }
+  },
+  {
+    "id": "hermes-04",
+    "fact": "Japan grew 11% at constant rates over nine months",
+    "must_match": [
+      "Japan",
+      [
+        "11%",
+        "10.5%"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue report",
+      "page": 1
+    }
+  },
+  {
+    "id": "hermes-05",
+    "fact": "Asia excluding Japan grew only 2% at constant rates",
+    "must_match": [
+      "Asia",
+      [
+        "2%",
+        "1.6%"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue report",
+      "page": 1
+    }
+  },
+  {
+    "id": "hermes-06",
+    "fact": "Leather Goods and Saddlery grew 10%",
+    "must_match": [
+      "Leather",
+      [
+        "10%",
+        "10.2%"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue report",
+      "page": 2
+    }
+  },
+  {
+    "id": "hermes-07",
+    "fact": "Watches fell 2%",
+    "must_match": [
+      "Watches",
+      [
+        "2%",
+        "1.9%"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue report",
+      "page": 2
+    }
+  },
+  {
+    "id": "hermes-08",
+    "fact": "Perfume and Beauty fell 1%",
+    "must_match": [
+      "Perfume",
+      [
+        "1%",
+        "0.7%"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue report",
+      "page": 2
+    }
+  },
+  {
+    "id": "hermes-09",
+    "fact": "Currency cost about €310m of revenue",
+    "must_match": [
+      "310",
+      [
+        "currency",
+        "exchange"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue report",
+      "page": 3
+    }
+  },
+  {
+    "id": "hermes-10",
+    "fact": "Three more leather workshops are planned by 2030",
+    "must_match": [
+      [
+        "workshop",
+        "workshops"
+      ],
+      [
+        "three",
+        "2030",
+        "2027",
+        "2028"
+      ]
+    ],
+    "source": {
+      "document": "Q3 2026 revenue report",
+      "page": 2
+    }
+  }
+]

@@ -1,0 +1,147 @@
+[
+  {
+    "id": "loreal-01",
+    "fact": "Nine-month sales were €35.33bn, up 6.9% like-for-like",
+    "must_match": [
+      [
+        "35.33",
+        "35,337",
+        "35.3"
+      ],
+      "6.9%"
+    ],
+    "source": {
+      "document": "Sales at 30 September 2026",
+      "page": 1
+    }
+  },
+  {
+    "id": "loreal-02",
+    "fact": "Q3 adjusted like-for-like growth was 7.7%",
+    "must_match": [
+      "7.7%",
+      [
+        "third quarter",
+        "Q3",
+        "quarter",
+        "3Q"
+      ],
+      [
+        "like-for-like",
+        "adjusted"
+      ]
+    ],
+    "source": {
+      "document": "Sales at 30 September 2026",
+      "page": 1
+    }
+  },
+  {
+    "id": "loreal-03",
+    "fact": "Luxe grew 5.8% adjusted over nine months",
+    "must_match": [
+      "Luxe",
+      [
+        "5.8%",
+        "5.7%"
+      ]
+    ],
+    "source": {
+      "document": "Sales at 30 September 2026",
+      "page": 4
+    }
+  },
+  {
+    "id": "loreal-04",
+    "fact": "Dermatological Beauty grew 11.6%",
+    "must_match": [
+      "Dermatological",
+      "11.6%"
+    ],
+    "source": {
+      "document": "Sales at 30 September 2026",
+      "page": 4
+    }
+  },
+  {
+    "id": "loreal-05",
+    "fact": "Professional Products grew 12.3% adjusted",
+    "must_match": [
+      "Professional",
+      [
+        "12.3%",
+        "12.4%"
+      ]
+    ],
+    "source": {
+      "document": "Sales at 30 September 2026",
+      "page": 3
+    }
+  },
+  {
+    "id": "loreal-06",
+    "fact": "Consumer Products grew 4.2%",
+    "must_match": [
+      "Consumer Products",
+      "4.2%"
+    ],
+    "source": {
+      "document": "Sales at 30 September 2026",
+      "page": 3
+    }
+  },
+  {
+    "id": "loreal-07",
+    "fact": "E-commerce grew around 17%",
+    "must_match": [
+      [
+        "commerce",
+        "E-commerce",
+        "ecommerce"
+      ],
+      "17%"
+    ],
+    "source": {
+      "document": "Sales at 30 September 2026",
+      "page": 1
+    }
+  },
+  {
+    "id": "loreal-08",
+    "fact": "SAPMENA-SSA grew 15.8% adjusted, the fastest region",
+    "must_match": [
+      "SAPMENA",
+      [
+        "15.8%",
+        "15.7%"
+      ]
+    ],
+    "source": {
+      "document": "Sales at 30 September 2026",
+      "page": 2
+    }
+  },
+  {
+    "id": "loreal-09",
+    "fact": "It bought a majority stake in Innovist, an Indian personal care house",
+    "must_match": [
+      "Innovist"
+    ],
+    "source": {
+      "document": "Sales at 30 September 2026",
+      "page": 1
+    }
+  },
+  {
+    "id": "loreal-10",
+    "fact": "North Asia grew 5.5% over nine months",
+    "must_match": [
+      "North Asia",
+      "5.5%"
+    ],
+    "source": {
+      "document": "Sales at 30 September 2026",
+      "page": 2
+    }
+  }
+]
