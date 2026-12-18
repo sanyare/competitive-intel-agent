@@ -60,7 +60,10 @@ A fact that fails is removed and listed, with the reason, under "Unverified, rem
 
 ## Run it
 
+You need Python 3 and [Claude Code](https://claude.com/claude-code), signed in; no API key is needed.
+
 ```
+git clone https://github.com/sanyare/competitive-intel-agent.git && cd competitive-intel-agent
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 
@@ -76,6 +79,10 @@ Sign in once: run `claude`, then type `/login`.
 ```
 
 Tests: `.venv/bin/python -m unittest discover -s tests -v`
+
+### Add your own company
+
+Add an entry to `brands.json` (copy the `hermes` one: name, group, a news `query`, and at least one official results PDF under `documents`), then run `.venv/bin/python -m ci brief <your-id>`. The checker keeps a quote or number only if it finds it in that PDF.
 
 ## Credits
 
